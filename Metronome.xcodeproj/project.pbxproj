@@ -7,19 +7,19 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		12418A22E9314DBF9C1A4C8B /* ProviderToast in Frameworks */ = {isa = PBXBuildFile; productRef = 0205DEDFCE0FDD0225BBE94D /* ProviderToast */; };
+		12418A22E9314DBF9C1A4C8B /* ProviderToolbar in Frameworks */ = {isa = PBXBuildFile; productRef = ECD2B91E313326C57D02933F /* ProviderToolbar */; };
 		22F4B73C2F6F55E212BA2102 /* PluginStorage in Frameworks */ = {isa = PBXBuildFile; productRef = CECB0E8CC947DBF2EBE7AEA3 /* PluginStorage */; };
 		3F5765FE69A7F6BF6B55DE70 /* ProviderSettingView in Frameworks */ = {isa = PBXBuildFile; productRef = EA08DACD98D409E2485ED6BD /* ProviderSettingView */; };
 		3FB404CECA6BD85826D92FE0 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 88EDEC69D98649193A6AF742 /* InfoPlist.strings */; };
-		4A5B0A10E1385F0DA830F92A /* ProviderToolbar in Frameworks */ = {isa = PBXBuildFile; productRef = ECD2B91E313326C57D02933F /* ProviderToolbar */; };
+		4A5B0A10E1385F0DA830F92A /* ProviderRootView in Frameworks */ = {isa = PBXBuildFile; productRef = ABEE7BC7F72EF4DB28289D7B /* ProviderRootView */; };
 		636936988A774422FAB46D68 /* MetronomeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A408B9D4FF3ED5687E79FA56 /* MetronomeApp.swift */; };
 		65BD83C8CC503C95AD3DBAA7 /* KernelCore in Frameworks */ = {isa = PBXBuildFile; productRef = 37BC15DCEB22C916FB765002 /* KernelCore */; };
-		69B17DFA9F082C04A233477E /* ProviderRootView in Frameworks */ = {isa = PBXBuildFile; productRef = ABEE7BC7F72EF4DB28289D7B /* ProviderRootView */; };
+		69B17DFA9F082C04A233477E /* ProviderMobileTabBar in Frameworks */ = {isa = PBXBuildFile; productRef = 1E227D046BA202056D14A03E /* ProviderMobileTabBar */; };
 		6B9012B6B419D5035A7C2E59 /* PluginActivityBar in Frameworks */ = {isa = PBXBuildFile; productRef = 36221AC5B03173938B8D5A23 /* PluginActivityBar */; };
 		6C7678C5AB05FB1E04953C7C /* PluginSettingGeneral in Frameworks */ = {isa = PBXBuildFile; productRef = 98B5058D133507E2F1973377 /* PluginSettingGeneral */; };
 		6EAC75B98AD23F760C310836 /* PluginAbout in Frameworks */ = {isa = PBXBuildFile; productRef = DCB9E87EE2BA54F49237A712 /* PluginAbout */; };
 		7730BE0D578E67CA49DB118D /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 0995329E396AF76446D94788 /* Localizable.xcstrings */; };
-		7A68E2A812F2D831EDB8FF53 /* ProviderTheme in Frameworks */ = {isa = PBXBuildFile; productRef = AB79A060C7BE3BF561E5E9EE /* ProviderTheme */; };
+		7A68E2A812F2D831EDB8FF53 /* ProviderToast in Frameworks */ = {isa = PBXBuildFile; productRef = 0205DEDFCE0FDD0225BBE94D /* ProviderToast */; };
 		7DDD77876C9423D4F2F8CD95 /* LumiFactory in Frameworks */ = {isa = PBXBuildFile; productRef = 3AF2C8AF50745AB9A3D6410C /* LumiFactory */; };
 		8304C4FDCF4EE135B899C42D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 357BB5EA121806105FC64247 /* Assets.xcassets */; };
 		8752736139FB219130DA4CFB /* PluginMetronome in Frameworks */ = {isa = PBXBuildFile; productRef = E87C0633FB95388D673103E1 /* PluginMetronome */; };
@@ -27,7 +27,9 @@
 		A2695A4CC927FFBFD3AEFB33 /* PluginSettingToolbar in Frameworks */ = {isa = PBXBuildFile; productRef = 9DFB54942A99C176902A1583 /* PluginSettingToolbar */; };
 		A86534027793040D2367C8EA /* WorkbenchRootView in Frameworks */ = {isa = PBXBuildFile; productRef = BC9F944E256264CA0B88A73E /* WorkbenchRootView */; };
 		A87D6522A9682A008CB4DB09 /* PluginSettingView in Frameworks */ = {isa = PBXBuildFile; productRef = B35D08749C5BEBFC9181DC0B /* PluginSettingView */; };
-		B1BF3CD1864BEF650146BED6 /* ProviderCommand in Frameworks */ = {isa = PBXBuildFile; productRef = F5875C281158F1D42928CEF0 /* ProviderCommand */; };
+		B1BF3CD1864BEF650146BED6 /* ProviderTheme in Frameworks */ = {isa = PBXBuildFile; productRef = AB79A060C7BE3BF561E5E9EE /* ProviderTheme */; };
+		B7F32715E0F4AE475FE191BC /* ProviderCommand in Frameworks */ = {isa = PBXBuildFile; productRef = F5875C281158F1D42928CEF0 /* ProviderCommand */; };
+		CB6E5D305684174730EC8E34 /* MetronomeMobileShell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CA8E5D150E9B42D37247D61 /* MetronomeMobileShell.swift */; };
 		D8F21A133E6E03633D96291E /* MetronomeManifest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 407BDD07F4EB5079E00FA855 /* MetronomeManifest.swift */; };
 		E33BDF6D688A57761D8E2637 /* PluginThemePack in Frameworks */ = {isa = PBXBuildFile; productRef = 70C89458545261479D138AAA /* PluginThemePack */; };
 		F12BB70AA2A06369AAB68075 /* PluginToast in Frameworks */ = {isa = PBXBuildFile; productRef = C9CF68D472149034793C8488 /* PluginToast */; };
@@ -44,6 +46,7 @@
 		407BDD07F4EB5079E00FA855 /* MetronomeManifest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetronomeManifest.swift; sourceTree = "<group>"; };
 		5BDC63AD86DC528DF769CF63 /* PluginActivityBar */ = {isa = PBXFileReference; lastKnownFileType = folder; name = PluginActivityBar; path = Packages/PluginActivityBar; sourceTree = SOURCE_ROOT; };
 		5BFA863CE2FEF94D948E4DEB /* PluginSettingGeneral */ = {isa = PBXFileReference; lastKnownFileType = folder; name = PluginSettingGeneral; path = Packages/PluginSettingGeneral; sourceTree = SOURCE_ROOT; };
+		5CA8E5D150E9B42D37247D61 /* MetronomeMobileShell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetronomeMobileShell.swift; sourceTree = "<group>"; };
 		8AFAF1515D2069AEB137BAB2 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		A2BA36331EBA36C19C2EF450 /* Metronome.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Metronome.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A408B9D4FF3ED5687E79FA56 /* MetronomeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetronomeApp.swift; sourceTree = "<group>"; };
@@ -69,11 +72,12 @@
 				9E6F511929238C99254D6B6F /* PluginCommand in Frameworks */,
 				F12BB70AA2A06369AAB68075 /* PluginToast in Frameworks */,
 				3F5765FE69A7F6BF6B55DE70 /* ProviderSettingView in Frameworks */,
-				69B17DFA9F082C04A233477E /* ProviderRootView in Frameworks */,
-				4A5B0A10E1385F0DA830F92A /* ProviderToolbar in Frameworks */,
-				12418A22E9314DBF9C1A4C8B /* ProviderToast in Frameworks */,
-				7A68E2A812F2D831EDB8FF53 /* ProviderTheme in Frameworks */,
-				B1BF3CD1864BEF650146BED6 /* ProviderCommand in Frameworks */,
+				69B17DFA9F082C04A233477E /* ProviderMobileTabBar in Frameworks */,
+				4A5B0A10E1385F0DA830F92A /* ProviderRootView in Frameworks */,
+				12418A22E9314DBF9C1A4C8B /* ProviderToolbar in Frameworks */,
+				7A68E2A812F2D831EDB8FF53 /* ProviderToast in Frameworks */,
+				B1BF3CD1864BEF650146BED6 /* ProviderTheme in Frameworks */,
+				B7F32715E0F4AE475FE191BC /* ProviderCommand in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -115,6 +119,7 @@
 				0995329E396AF76446D94788 /* Localizable.xcstrings */,
 				A408B9D4FF3ED5687E79FA56 /* MetronomeApp.swift */,
 				407BDD07F4EB5079E00FA855 /* MetronomeManifest.swift */,
+				5CA8E5D150E9B42D37247D61 /* MetronomeMobileShell.swift */,
 				88EDEC69D98649193A6AF742 /* InfoPlist.strings */,
 			);
 			path = MetronomeApp;
@@ -152,6 +157,7 @@
 				82362ACBFA5B20D614BF2F44 /* PluginCommand */,
 				C9CF68D472149034793C8488 /* PluginToast */,
 				EA08DACD98D409E2485ED6BD /* ProviderSettingView */,
+				1E227D046BA202056D14A03E /* ProviderMobileTabBar */,
 				ABEE7BC7F72EF4DB28289D7B /* ProviderRootView */,
 				ECD2B91E313326C57D02933F /* ProviderToolbar */,
 				0205DEDFCE0FDD0225BBE94D /* ProviderToast */,
@@ -242,6 +248,7 @@
 			files = (
 				636936988A774422FAB46D68 /* MetronomeApp.swift in Sources */,
 				D8F21A133E6E03633D96291E /* MetronomeManifest.swift in Sources */,
+				CB6E5D305684174730EC8E34 /* MetronomeMobileShell.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -596,7 +603,7 @@
 			repositoryURL = "https://github.com/lumi-softworks/LumiProviders.git";
 			requirement = {
 				kind = exactVersion;
-				version = 1.26.0;
+				version = 1.28.1;
 			};
 		};
 		B746FA1C33413E6E1CBF75EE /* XCRemoteSwiftPackageReference "LumiFactory" */ = {
@@ -604,7 +611,7 @@
 			repositoryURL = "https://github.com/lumi-softworks/LumiFactory.git";
 			requirement = {
 				kind = exactVersion;
-				version = 1.3.0;
+				version = 1.7.8;
 			};
 		};
 		C048A36AEE3422F5249370B8 /* XCRemoteSwiftPackageReference "LumiPluginRootView" */ = {
@@ -620,7 +627,7 @@
 			repositoryURL = "https://github.com/lumi-softworks/LumiSettings.git";
 			requirement = {
 				kind = exactVersion;
-				version = 1.1.1;
+				version = 1.1.2;
 			};
 		};
 		D50E02AB59865CE6D062ECE3 /* XCRemoteSwiftPackageReference "LumiPluginCommand" */ = {
@@ -662,6 +669,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 88ACF45D9AB3D2B1F1F46B70 /* XCRemoteSwiftPackageReference "LumiProviders" */;
 			productName = ProviderToast;
+		};
+		1E227D046BA202056D14A03E /* ProviderMobileTabBar */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 88ACF45D9AB3D2B1F1F46B70 /* XCRemoteSwiftPackageReference "LumiProviders" */;
+			productName = ProviderMobileTabBar;
 		};
 		36221AC5B03173938B8D5A23 /* PluginActivityBar */ = {
 			isa = XCSwiftPackageProductDependency;

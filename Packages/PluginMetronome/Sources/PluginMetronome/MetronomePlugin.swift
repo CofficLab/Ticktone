@@ -1,6 +1,8 @@
 import KernelCore
 import ProviderContentView
 import ProviderDocsView
+import ProviderMobileTabBar
+import ProviderToolbar
 import SwiftUI
 
 /// 节拍器插件 —— 采样级精准的练习节拍器。
@@ -17,6 +19,11 @@ public final class MetronomePlugin: SuperPlugin {
 
     /// 插件级唯一的会话状态，主视图直接引用它。
     private let sharedViewModel: MetronomeViewModel
+
+    #if os(iOS)
+    /// 移动端会话。与桌面共享同一个 `sharedViewModel`，避免两套节拍状态。
+    private lazy var mobileFeature = MetronomeMobileFeature(viewModel: sharedViewModel)
+    #endif
 
     public var name: String { MetronomeLocalization.string("Metronome") }
 
@@ -51,11 +58,54 @@ public final class MetronomePlugin: SuperPlugin {
     public func onBoot(kernel: KernelCoreContainer) throws {
         kernel.resolveProvider((any ContentViewProviding).self)?
             .setContentView(AnyView(MetronomeMainView(viewModel: sharedViewModel)))
+
+        // iOS 宿主注册了移动标签注册表时，插件自行贡献整页 UI；
+        // macOS 宿主没有该注册表，这里自动变成 no-op。
+        try contributeMobileTab(to: kernel)
+    }
+
+    public func onEnable(kernel: KernelCoreContainer) async throws {
+        try contributeMobileTab(to: kernel)
+    }
+
+    /// 把移动端整页贡献到宿主底部标签栏。
+    ///
+    /// 页面内部自带 `NavigationStack`，导航栏贡献由页面自己挂载；
+    /// 这里只把页面和宿主注入的导航栏能力接通。
+    private func contributeMobileTab(to kernel: KernelCoreContainer) throws {
+        #if os(iOS)
+        guard let tabs = kernel.resolveProvider((any MobileTabBarProviding).self) else { return }
+        let ownerID = id
+        try kernel.trackContribution {
+            tabs.removeItems(ownedBy: ownerID)
+        }
+        let feature = mobileFeature
+        let navigationBar = kernel.resolveProvider((any IOSNavigationBarProviding).self)
+        tabs.addItems([
+            MobileTabBarItem(
+                id: "\(id).mobile",
+                title: name,
+                systemImage: "metronome",
+                order: order,
+                ownerPluginID: id
+            ) {
+                AnyView(
+                    MetronomeMobilePage(
+                        feature: feature,
+                        navigationBar: navigationBar
+                    )
+                )
+            },
+        ])
+        #endif
     }
 
     public func onShutdown(kernel: KernelCoreContainer) throws {
         sharedViewModel.stop()
         kernel.resolveProvider((any ContentViewProviding).self)?.setContentView(nil)
+        #if os(iOS)
+        kernel.resolveProvider((any MobileTabBarProviding).self)?.removeItems(ownedBy: id)
+        #endif
     }
 
     public func onUnregister(kernel: KernelCoreContainer) throws {

@@ -14,7 +14,7 @@ let package = Package(
     dependencies: [
         .package(url: "https://github.com/lumi-softworks/LumiKernel.git", from: "1.1.0"),
         .package(url: "https://github.com/lumi-softworks/LumiUI.git", from: "1.12.0"),
-        .package(url: "https://github.com/lumi-softworks/LumiProviders.git", from: "1.21.0"),
+        .package(url: "https://github.com/lumi-softworks/LumiProviders.git", from: "1.28.1"),
     ],
     targets: [
         .target(
@@ -29,6 +29,8 @@ let package = Package(
                 .product(name: "LumiUI", package: "LumiUI"),
                 .product(name: "ProviderContentView", package: "LumiProviders"),
                 .product(name: "ProviderDocsView", package: "LumiProviders"),
+                .product(name: "ProviderMobileTabBar", package: "LumiProviders"),
+                .product(name: "ProviderToolbar", package: "LumiProviders"),
             ],
             path: "Sources/PluginMetronome",
             resources: [

@@ -21,6 +21,8 @@ import PluginActivityBar
 import PluginCommand
 import PluginStorage
 import ProviderCommand
+#else
+import ProviderMobileTabBar
 #endif
 
 /// Ticktone 的宿主清单：App 与共享装配引擎 LumiFactory 之间的全部差异。
@@ -72,8 +74,14 @@ enum MetronomeManifest {
             try kernel.registerProvider((any CommandProviding).self, DefaultCommandProviding())
         }
         #else
-        // 移动端根视图自带 NavigationStack，标准壳会再包一层栈；
-        // 与 Wakey 同模式：宿主自带完整壳（导航 + 设置 sheet）。
+        // iOS 没有工作台，插件改往移动端标签注册表插入整页 UI。
+        // 宿主只提供注册表与设置 sheet，不再硬编码 iOS 功能清单。
+        manifest.registerProviders = { kernel in
+            try kernel.registerProvider(
+                (any MobileTabBarProviding).self,
+                DefaultMobileTabBarProviding()
+            )
+        }
         manifest.makeMainView = { kernel in
             makeMobileMainView(kernel: kernel, identity: identity)
         }
@@ -162,22 +170,27 @@ enum MetronomeManifest {
         kernel: KernelCoreContainer,
         identity: HostIdentity
     ) -> AnyView {
-        let feature = MetronomeMobileFeature(viewModel: viewModel)
-        guard let navigationBar = kernel.resolveProvider((any IOSNavigationBarProviding).self) else {
-            return toastOverlay(AnyView(MetronomeMobileRootView(feature: feature)), kernel: kernel)
+        let shell: AnyView
+        if let tabs = kernel.resolveProvider((any MobileTabBarProviding).self) {
+            shell = AnyView(MetronomeMobileShell(tabs: tabs))
+        } else {
+            shell = AnyView(
+                ContentUnavailableView(
+                    String(localized: "Metronome unavailable", bundle: .main),
+                    systemImage: "metronome"
+                )
+                .accessibilityIdentifier("metronome.main.window")
+            )
         }
+        guard let navigationBar = kernel.resolveProvider((any IOSNavigationBarProviding).self) else {
+            return toastOverlay(shell, kernel: kernel)
+        }
+        // 设置仍是导航栏齿轮 + sheet：齿轮由 SettingsToolbarPlugin 贡献到
+        // 导航栏注册表，插件页面自己把注册表项挂到页内导航栈上。
         return AnyView(
             IOSSettingsAppShell(
                 title: identity.appName,
-                mainView: toastOverlay(
-                    AnyView(
-                        MetronomeMobileNavigationHost(
-                            navigationBar: navigationBar,
-                            feature: feature
-                        )
-                    ),
-                    kernel: kernel
-                ),
+                mainView: toastOverlay(shell, kernel: kernel),
                 settingsView: makeMobileSettingsView(kernel: kernel),
                 navigationBarProvider: navigationBar,
                 navigationBarMode: .host
@@ -207,26 +220,3 @@ enum MetronomeManifest {
     }
     #endif
 }
-
-#if !os(macOS)
-/// 把插件贡献的导航栏项挂到移动根视图自己的导航栈内。
-@MainActor
-private struct MetronomeMobileNavigationHost: View {
-    @StateObject private var navigationItems: IOSNavigationBarItemsBridge
-    let feature: MetronomeMobileFeature
-
-    init(navigationBar: any IOSNavigationBarProviding, feature: MetronomeMobileFeature) {
-        _navigationItems = StateObject(
-            wrappedValue: IOSNavigationBarItemsBridge(provider: navigationBar)
-        )
-        self.feature = feature
-    }
-
-    var body: some View {
-        MetronomeMobileRootView(
-            feature: feature,
-            trailingToolbarItems: navigationItems.items
-        )
-    }
-}
-#endif
