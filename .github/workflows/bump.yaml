@@ -52,8 +52,8 @@ jobs:
 
       - name: Update Xcode Project Version
         run: |
-          # 更新 project.pbxproj 中的 MARKETING_VERSION
-          sed -i '' "s/MARKETING_VERSION = [^;]*/MARKETING_VERSION = ${{ env.new_version }};/g" Metronome.xcodeproj/project.pbxproj
+          # 更新 project.pbxproj 中的 MARKETING_VERSION（保留原有分号）
+          sed -i '' "s/MARKETING_VERSION = [^;]*/MARKETING_VERSION = ${{ env.new_version }}/" Metronome.xcodeproj/project.pbxproj
 
       - name: 更新构建号
         run: |
