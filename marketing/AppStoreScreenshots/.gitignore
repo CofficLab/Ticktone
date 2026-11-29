@@ -1,0 +1,5 @@
+# 渲染产物，由 src/ + render.sh 生成
+/mac-*/
+/ios-*/
+/ipad-*/
+.DS_Store
