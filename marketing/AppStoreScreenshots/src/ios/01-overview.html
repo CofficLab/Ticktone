@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1320">
+<title>节拍匠 — 总览（iPhone）</title>
+<link rel="stylesheet" href="../shared/poster.css">
+</head>
+<body class="ios">
+<div class="bg"></div>
+<div class="rings"></div>
+<div class="rings b"></div>
+
+<div class="copy">
+  <div class="brand-row">
+    <img class="app-icon" src="../assets/ticktone-icon.png" alt="">
+    <span class="app-name">节拍匠</span>
+    <span class="pill">精准节拍器</span>
+  </div>
+  <div class="rule"></div>
+  <h1>每一次练习<br>都有稳定节拍</h1>
+  <div class="sub">采样级精准引擎，界面再忙也不漂移<br>macOS 与 iOS 原生体验</div>
+</div>
+
+<div class="mobile-visual" id="app"></div>
+
+<script src="../shared/window.js"></script>
+<script>
+renderTicktone({
+  bpm: 100, marking: 'Andante', measure: '第 3 小节',
+  playing: true, litBeat: 0,
+  beats: 4, unit: 4, accents: ['accent', 'normal', 'normal', 'muted'],
+  subdivision: 0, soundSet: 0, volume: 80,
+  countIn: 0, training: false, presets: [],
+  focus: null, toast: null,
+  mobileHide: ['practice', 'presets']
+});
+</script>
+</body>
+</html>
