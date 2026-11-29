@@ -48,6 +48,27 @@
       presetCount: (n) => `${n} 個`,
       emptyPresets: '還沒有預設，調好速度後點「儲存目前」。',
     },
+    ja: {
+      appName: 'Ticktone',
+      start: '開始', stop: '停止',
+      dotsNote: '拍をタップ：アクセント / 通常 / ミュート',
+      tempo: 'テンポ', signature: '拍子', subdivision: '分割', sound: '音色',
+      options: 'オプション', practice: '練習サポート', presets: 'プリセット',
+      active: '有効', commonSig: '定番', running: '実行中',
+      subdivisionItems: ['なし', '8分', '3連符', '16分'],
+      soundItems: ['クラシック', 'エレクトロニック', 'ウッド'],
+      muteVisual: 'ミュート（視覚のみ）', haptics: '触覚フィードバック',
+      perfLock: 'パフォーマンスロック（再生中固定）',
+      countIn: 'カウントイン',
+      countInItems: ['オフ', '1 小節', '2 小節'],
+      tempoTraining: 'テンポトレーニング', targetTempo: '目標テンポ',
+      everyMeasures: (n) => `${n} 小節ごと`,
+      stepPer: (n) => `1回ごとに ${n} BPM`,
+      hint: (bpm, per, step, target) => `${bpm} BPM から ${per} 小節ごとに +${step}、${target} BPM まで。`,
+      saveCurrent: '設定を保存',
+      presetCount: (n) => `${n} 件`,
+      emptyPresets: 'プリセットはまだありません。テンポを設定してから「設定を保存」をタップ。',
+    },
     en: {
       appName: 'Ticktone',
       start: 'Start', stop: 'Stop',
@@ -71,7 +92,12 @@
     },
   };
 
-  const pack = (cfg) => PACKS[cfg.lang === 'en' ? 'en' : cfg.lang === 'hant' ? 'hant' : 'zh'];
+  const pack = (cfg) => {
+    if (cfg.lang === 'en') return PACKS.en;
+    if (cfg.lang === 'hant') return PACKS.hant;
+    if (cfg.lang === 'ja') return PACKS.ja;
+    return PACKS.zh;
+  };
 
   const ICON = {
     gear: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1.03 1.56V21a2 2 0 1 1-4 0v-.09a1.7 1.7 0 0 0-1.1-1.56 1.7 1.7 0 0 0-1.88.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.6 15a1.7 1.7 0 0 0-1.56-1.03H3a2 2 0 1 1 0-4h.09A1.7 1.7 0 0 0 4.6 8.9a1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.7 1.7 0 0 0 9 4.6a1.7 1.7 0 0 0 1.03-1.56V3a2 2 0 1 1 4 0v.09A1.7 1.7 0 0 0 15 4.6a1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.7 1.7 0 0 0 19.4 9v.03c.12.64.7 1.03 1.56 1.03H21a2 2 0 1 1 0 4h-.09a1.7 1.7 0 0 0-1.51 1z"/></svg>',
