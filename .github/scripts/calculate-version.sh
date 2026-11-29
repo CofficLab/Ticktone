@@ -21,8 +21,15 @@ INCREMENT_TYPE=$("${SCRIPT_DIR}/bump-version.sh")
 GIT_TAG=$(git describe --tags --match "v*" --abbrev=0 2>/dev/null || echo "v0.0.0")
 GIT_TAG="${GIT_TAG#v}"
 
-# Read MARKETING_VERSION from project.yml (XcodeGen)
-PROJECT_VERSION=$(grep -m1 'MARKETING_VERSION' project.yml | sed 's/.*MARKETING_VERSION: *"\([^"]*\)".*/\1/' | xargs)
+# Read MARKETING_VERSION from project.pbxproj
+PROJECT_FILE=$(find . -maxdepth 2 -name "*.xcodeproj" -print -quit)
+
+if [ -z "$PROJECT_FILE" ]; then
+  echo "Error: No .xcodeproj file found" >&2
+  exit 1
+fi
+
+PROJECT_VERSION=$(grep -m1 'MARKETING_VERSION = ' "$PROJECT_FILE/project.pbxproj" | sed 's/.*MARKETING_VERSION = \([^;]*\).*/\1/' | xargs)
 
 # Compare versions and use the larger one
 LAST_TAG=$(printf '%s\n%s\n' "$GIT_TAG" "$PROJECT_VERSION" | sort -V | tail -n1)

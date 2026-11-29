@@ -50,26 +50,22 @@ jobs:
           echo "prev_version=$LAST_TAG" >> $GITHUB_ENV
           echo "New Version: $NEW_VERSION"
 
-      - name: Update XcodeGen project.yml Version
+      - name: Update Xcode Project Version
         run: |
-          # 更新 project.yml 中的 MARKETING_VERSION
-          sed -i '' "s/MARKETING_VERSION: \"[^\"]*\"/MARKETING_VERSION: \"${{ env.new_version }}\"/" project.yml
+          # 更新 project.pbxproj 中的 MARKETING_VERSION
+          sed -i '' "s/MARKETING_VERSION = [^;]*/MARKETING_VERSION = ${{ env.new_version }};/g" Metronome.xcodeproj/project.pbxproj
 
       - name: 更新构建号
         run: |
-          # 更新 project.yml 中的 CURRENT_PROJECT_VERSION
-          CURRENT_BUILD=$(grep -m1 'CURRENT_PROJECT_VERSION' project.yml | sed 's/.*: *"\([0-9]*\)".*/\1/' | xargs)
-          sed -i '' "s/CURRENT_PROJECT_VERSION: \"[0-9]*\"/CURRENT_PROJECT_VERSION: \"$((CURRENT_BUILD + 1))\"/" project.yml
-
-      - name: 重新生成 Xcode 项目
-        run: |
-          brew install xcodegen
-          xcodegen generate
+          # 更新 project.pbxproj 中的 CURRENT_PROJECT_VERSION
+          CURRENT_BUILD=$(grep -m1 'CURRENT_PROJECT_VERSION = ' Metronome.xcodeproj/project.pbxproj | sed 's/.*CURRENT_PROJECT_VERSION = \([0-9]*\).*/\1/')
+          NEW_BUILD=$((CURRENT_BUILD + 1))
+          sed -i '' "s/CURRENT_PROJECT_VERSION = [0-9]*/CURRENT_PROJECT_VERSION = $NEW_BUILD/g" Metronome.xcodeproj/project.pbxproj
 
       - name: 生成标签（pre 分支）
         if: github.ref == 'refs/heads/pre'
         run: |
-          build=$(grep -m1 'CURRENT_PROJECT_VERSION' project.yml | sed 's/.*: *"\([0-9]*\)".*/\1/' | xargs)
+          build=$(grep -m1 'CURRENT_PROJECT_VERSION = ' Metronome.xcodeproj/project.pbxproj | sed 's/.*CURRENT_PROJECT_VERSION = \([0-9]*\).*/\1/')
           echo "tag=p${{ env.new_version }}($build)" >> $GITHUB_ENV
 
       - name: 生成标签（main 分支）
@@ -89,8 +85,8 @@ jobs:
       - name: 输出最终摘要
         if: always()
         run: |
-          # 获取更新后的构建号（从 project.yml 读取）
-          NEW_B_VER=$(grep -m1 'CURRENT_PROJECT_VERSION' project.yml | sed 's/.*: *"\([0-9]*\)".*/\1/' | xargs)
+          # 获取更新后的构建号（从 project.pbxproj 读取）
+          NEW_B_VER=$(grep -m1 'CURRENT_PROJECT_VERSION = ' Metronome.xcodeproj/project.pbxproj | sed 's/.*CURRENT_PROJECT_VERSION = \([0-9]*\).*/\1/')
 
           echo "## ✅ 版本 Bump 完成" >> $GITHUB_STEP_SUMMARY
           echo "" >> $GITHUB_STEP_SUMMARY
