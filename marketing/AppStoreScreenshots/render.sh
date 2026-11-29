@@ -1,8 +1,9 @@
 #!/bin/zsh
-# Render Ticktone App Store posters (zh-Hans and en).
-#   mac/    mac-en/    2880 × 1800   (macOS 16:10)
-#   ios/    ios-en/    1320 × 2868   (iPhone 6.9")
-#   ipad/   ipad-en/   2064 × 2752   (iPad 13")
+# Render Ticktone App Store posters (zh-Hans, zh-Hant and en).
+#   mac-hans/ mac-en/ mac-hant/         2880 × 1800   (macOS 16:10)
+#   ios-hans/ ios-en/ ios-hant/         1320 × 2868   (iPhone 6.9", optional large-display slot)
+#   ios-medium-hans/ ios-medium-en/ ios-medium-hant/  1206 × 2622  (iPhone 6.3", required ASC slot)
+#   ipad-hans/ ipad-en/ ipad-hant/      2064 × 2752   (iPad 13")
 set -euo pipefail
 
 cd "$(dirname "$0")"
@@ -22,18 +23,18 @@ render() {
 posters=(01-overview 02-tempo 03-signature 04-accent 05-practice 06-presets)
 
 for name in $posters; do
-  render "$name" mac mac 2880 1800
-  echo "rendered mac/${name}.png"
+  render "$name" mac mac-hans 2880 1800
+  echo "rendered mac-hans/${name}.png"
 done
 
 for name in $posters; do
-  render "$name" ios ios 1320 2868
-  echo "rendered ios/${name}.png"
+  render "$name" ios ios-hans 1320 2868
+  echo "rendered ios-hans/${name}.png"
 done
 
 for name in $posters; do
-  render "$name" ipad ipad 2064 2752
-  echo "rendered ipad/${name}.png"
+  render "$name" ipad ipad-hans 2064 2752
+  echo "rendered ipad-hans/${name}.png"
 done
 
 for name in $posters; do
@@ -50,3 +51,35 @@ for name in $posters; do
   render "$name" en/ipad ipad-en 2064 2752
   echo "rendered ipad-en/${name}.png"
 done
+
+for name in $posters; do
+  render "$name" hant/mac mac-hant 2880 1800
+  echo "rendered mac-hant/${name}.png"
+done
+
+for name in $posters; do
+  render "$name" hant/ios ios-hant 1320 2868
+  echo "rendered ios-hant/${name}.png"
+done
+
+for name in $posters; do
+  render "$name" hant/ipad ipad-hant 2064 2752
+  echo "rendered ipad-hant/${name}.png"
+done
+
+# App Store Connect requires the "iPhone with Dynamic Island (medium display)" slot
+# (1179x2556 or 1206x2622). The 1320x2868 renders only fit the optional large-display
+# slot, so derive a 1206x2622 set from them.
+python3 - <<'PY'
+from pathlib import Path
+from PIL import Image
+
+for src, dst in (("ios-hans", "ios-medium-hans"), ("ios-en", "ios-medium-en"), ("ios-hant", "ios-medium-hant")):
+    dst_dir = Path(dst)
+    dst_dir.mkdir(exist_ok=True)
+    for p in sorted(Path(src).glob("*.png")):
+        Image.open(p).convert("RGB").resize((1206, 2622), Image.LANCZOS).save(
+            dst_dir / p.name, optimize=True
+        )
+        print(f"rendered {dst_dir}/{p.name}")
+PY

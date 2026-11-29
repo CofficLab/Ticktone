@@ -1,5 +1,5 @@
 /* Ticktone marketing mockup builder — injects the app UI into #app.
-   Shared by mac / ios / ipad posters, zh-Hans and en. */
+   Shared by mac / ios / ipad posters, zh-Hans, zh-Hant and en. */
 
 (function () {
   const IS_MAC = document.body.classList.contains('mac');
@@ -27,6 +27,27 @@
       presetCount: (n) => `${n} 个`,
       emptyPresets: '还没有预设，调好速度后点「保存当前」。',
     },
+    hant: {
+      appName: '節拍匠',
+      start: '開始', stop: '停止',
+      dotsNote: '點按拍點：強 / 一般 / 靜音',
+      tempo: '速度', signature: '拍號', subdivision: '細分', sound: '音色',
+      options: '選項', practice: '練習輔助', presets: '預設',
+      active: '已啟用', commonSig: '常用拍號', running: '進行中',
+      subdivisionItems: ['無', '八分', '三連音', '十六分'],
+      soundItems: ['經典', '電子', '木魚'],
+      muteVisual: '靜音（只保留視覺）', haptics: '觸覺回饋',
+      perfLock: '演出鎖定（播放中鎖定速度與拍號）',
+      countIn: '開始前預備拍',
+      countInItems: ['關閉', '1 小節', '2 小節'],
+      tempoTraining: '變速訓練', targetTempo: '目標速度',
+      everyMeasures: (n) => `每 ${n} 小節`,
+      stepPer: (n) => `每次調整 ${n} BPM`,
+      hint: (bpm, per, step, target) => `從 ${bpm} BPM 起，每 ${per} 小節 +${step}，至 ${target} BPM。`,
+      saveCurrent: '儲存目前',
+      presetCount: (n) => `${n} 個`,
+      emptyPresets: '還沒有預設，調好速度後點「儲存目前」。',
+    },
     en: {
       appName: 'Ticktone',
       start: 'Start', stop: 'Stop',
@@ -50,7 +71,7 @@
     },
   };
 
-  const pack = (cfg) => PACKS[cfg.lang === 'en' ? 'en' : 'zh'];
+  const pack = (cfg) => PACKS[cfg.lang === 'en' ? 'en' : cfg.lang === 'hant' ? 'hant' : 'zh'];
 
   const ICON = {
     gear: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1.03 1.56V21a2 2 0 1 1-4 0v-.09a1.7 1.7 0 0 0-1.1-1.56 1.7 1.7 0 0 0-1.88.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.6 15a1.7 1.7 0 0 0-1.56-1.03H3a2 2 0 1 1 0-4h.09A1.7 1.7 0 0 0 4.6 8.9a1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.7 1.7 0 0 0 9 4.6a1.7 1.7 0 0 0 1.03-1.56V3a2 2 0 1 1 4 0v.09A1.7 1.7 0 0 0 15 4.6a1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.7 1.7 0 0 0 19.4 9v.03c.12.64.7 1.03 1.56 1.03H21a2 2 0 1 1 0 4h-.09a1.7 1.7 0 0 0-1.51 1z"/></svg>',
