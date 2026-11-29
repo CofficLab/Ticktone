@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1320">
+<title>Ticktone — Acento（iPad）</title>
+<link rel="stylesheet" href="../../shared/poster.css">
+</head>
+<body class="ipad">
+<div class="bg"></div>
+<div class="rings"></div>
+<div class="rings b"></div>
+
+<div class="copy">
+  <div class="brand-row">
+    <img class="app-icon" src="../../assets/ticktone-icon.png" alt="">
+    <span class="app-name">Ticktone</span>
+    <span class="pill">Acento</span>
+  </div>
+  <div class="rule"></div>
+  <h1>Troque os acentos<br>na hora</h1>
+  <div class="sub">Fraco, normal, acento e mudo<br>Toque um pulso para alternar o estado</div>
+</div>
+
+<div class="mobile-visual" id="app"></div>
+
+<script src="../../shared/window.js"></script>
+<script>
+renderTicktone({
+  lang: 'pt',
+  bpm: 112, marking: 'Moderato', measure: '4 compassos',
+  playing: true, litBeat: 0,
+  beats: 4, unit: 4, accents: ['accent', 'normal', 'muted', 'normal'],
+  subdivision: 0, soundSet: 0, volume: 80,
+  countIn: 0, training: false, presets: [],
+  focus: 'dots', toast: 'Toque nos pulsos: Acento / Normal / Mudo',
+  mobileHide: ['practice', 'presets']
+});
+</script>
+</body>
+</html>

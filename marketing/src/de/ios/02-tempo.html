@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1320">
+<title>Ticktone — Tempo（iPhone）</title>
+<link rel="stylesheet" href="../../shared/poster.css">
+</head>
+<body class="ios">
+<div class="bg"></div>
+<div class="rings"></div>
+<div class="rings b"></div>
+
+<div class="copy">
+  <div class="brand-row">
+    <img class="app-icon" src="../../assets/ticktone-icon.png" alt="">
+    <span class="app-name">Ticktone</span>
+    <span class="pill">30–300 BPM</span>
+  </div>
+  <div class="rule"></div>
+  <h1>Vom Lento<br>bis zum Presto</h1>
+  <div class="sub">Italienische Tempoangaben und Tap-Tempo<br>Sperre beim Abspielen – kein Fehltippen</div>
+</div>
+
+<div class="mobile-visual" id="app"></div>
+
+<script src="../../shared/window.js"></script>
+<script>
+renderTicktone({
+  lang: 'de',
+  bpm: 120, marking: 'Allegro', measure: '2 Takte',
+  playing: false,
+  beats: 4, unit: 4, accents: ['accent', 'normal', 'normal', 'normal'],
+  subdivision: 0, soundSet: 0, volume: 80,
+  countIn: 0, training: false, presets: [],
+  focus: 'tempo', toast: '„Tippen“ mehrmals antippen, um das Tempo zu messen',
+  mobileHide: ['practice', 'presets']
+});
+</script>
+</body>
+</html>

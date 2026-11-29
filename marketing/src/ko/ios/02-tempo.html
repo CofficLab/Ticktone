@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1320">
+<title>Ticktone — 템포（iPhone）</title>
+<link rel="stylesheet" href="../../shared/poster.css">
+</head>
+<body class="ios">
+<div class="bg"></div>
+<div class="rings"></div>
+<div class="rings b"></div>
+
+<div class="copy">
+  <div class="brand-row">
+    <img class="app-icon" src="../../assets/ticktone-icon.png" alt="">
+    <span class="app-name">Ticktone</span>
+    <span class="pill">30–300 BPM</span>
+  </div>
+  <div class="rule"></div>
+  <h1>느린 템포부터<br>빠른 패시지까지</h1>
+  <div class="sub">이탈리아어 템포 표기와 탭 템포<br>재생 중 잠금, 잘못 누를 걱정 없음</div>
+</div>
+
+<div class="mobile-visual" id="app"></div>
+
+<script src="../../shared/window.js"></script>
+<script>
+renderTicktone({
+  lang: 'ko',
+  bpm: 120, marking: 'Allegro', measure: '2마디',
+  playing: false,
+  beats: 4, unit: 4, accents: ['accent', 'normal', 'normal', 'normal'],
+  subdivision: 0, soundSet: 0, volume: 80,
+  countIn: 0, training: false, presets: [],
+  focus: 'tempo', toast: '「탭」을 연속으로 눌러 템포를 측정하세요',
+  mobileHide: ['practice', 'presets']
+});
+</script>
+</body>
+</html>

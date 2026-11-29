@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1320">
+<title>Ticktone — Taktart & Unterteilung（iPhone）</title>
+<link rel="stylesheet" href="../../shared/poster.css">
+</head>
+<body class="ios">
+<div class="bg"></div>
+<div class="rings"></div>
+<div class="rings b"></div>
+
+<div class="copy">
+  <div class="brand-row">
+    <img class="app-icon" src="../../assets/ticktone-icon.png" alt="">
+    <span class="app-name">Ticktone</span>
+    <span class="pill">Taktart & Unterteilung</span>
+  </div>
+  <div class="rule"></div>
+  <h1>Taktart und Raster<br>frei einstellen</h1>
+  <div class="sub">Übliche Taktarten von 2/4 bis 12/8<br>Unterteilung in zwei, drei oder vier</div>
+</div>
+
+<div class="mobile-visual" id="app"></div>
+
+<script src="../../shared/window.js"></script>
+<script>
+renderTicktone({
+  lang: 'de',
+  bpm: 96, marking: 'Andante', measure: '2 Takte',
+  playing: true, litBeat: 0,
+  beats: 6, unit: 8, accents: ['accent', 'normal', 'normal', 'accent', 'normal', 'normal'],
+  subdivision: 2, soundSet: 0, volume: 80,
+  countIn: 0, training: false, presets: [],
+  focus: 'signature', toast: null,
+  mobileHide: ['practice', 'presets']
+});
+</script>
+</body>
+</html>

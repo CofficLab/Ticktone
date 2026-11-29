@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1320">
+<title>Ticktone — Présentation（iPad）</title>
+<link rel="stylesheet" href="../../shared/poster.css">
+</head>
+<body class="ipad">
+<div class="bg"></div>
+<div class="rings"></div>
+<div class="rings b"></div>
+
+<div class="copy">
+  <div class="brand-row">
+    <img class="app-icon" src="../../assets/ticktone-icon.png" alt="">
+    <span class="app-name">Ticktone</span>
+    <span class="pill">Métronome précis</span>
+  </div>
+  <div class="rule"></div>
+  <h1>Un rythme stable<br>à chaque séance</h1>
+  <div class="sub">Précision à l’échantillon, sans dérive<br>Natif sur macOS et iOS</div>
+</div>
+
+<div class="mobile-visual" id="app"></div>
+
+<script src="../../shared/window.js"></script>
+<script>
+renderTicktone({
+  lang: 'fr',
+  bpm: 100, marking: 'Andante', measure: '3 mesures',
+  playing: true, litBeat: 0,
+  beats: 4, unit: 4, accents: ['accent', 'normal', 'normal', 'muted'],
+  subdivision: 0, soundSet: 0, volume: 80,
+  countIn: 0, training: false, presets: [],
+  focus: null, toast: null,
+  mobileHide: ['practice', 'presets']
+});
+</script>
+</body>
+</html>

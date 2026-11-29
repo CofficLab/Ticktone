@@ -1,5 +1,5 @@
 /* Ticktone marketing mockup builder — injects the app UI into #app.
-   Shared by mac / ios / ipad posters, zh-Hans, zh-Hant and en. */
+   Shared by mac / ios / ipad posters in every language. */
 
 (function () {
   const IS_MAC = document.body.classList.contains('mac');
@@ -69,6 +69,111 @@
       presetCount: (n) => `${n} 件`,
       emptyPresets: 'プリセットはまだありません。テンポを設定してから「設定を保存」をタップ。',
     },
+    es: {
+      appName: 'Ticktone',
+      start: 'Iniciar', stop: 'Detener',
+      dotsNote: 'Toca los pulsos: Acento / Normal / Silencio',
+      tempo: 'Tempo', signature: 'Compás', subdivision: 'Subdivisión', sound: 'Sonido',
+      options: 'Opciones', practice: 'Ayudas de práctica', presets: 'Preajustes',
+      active: 'Activo', commonSig: 'Común', running: 'En curso',
+      subdivisionItems: ['Ninguna', 'Corchea', 'Tresillo', 'Semicorchea'],
+      soundItems: ['Clásico', 'Electrónico', 'Madera'],
+      muteVisual: 'Silencio (solo visual)', haptics: 'Vibración',
+      perfLock: 'Bloqueo en directo',
+      countIn: 'Cuenta previa',
+      countInItems: ['No', '1 compás', '2 compases'],
+      tempoTraining: 'Entrenamiento de tempo', targetTempo: 'Tempo objetivo',
+      everyMeasures: (n) => `Cada ${n} compases`,
+      stepPer: (n) => `${n} BPM por paso`,
+      hint: (bpm, per, step, target) => `Desde ${bpm} BPM, +${step} cada ${per} compases, hasta ${target} BPM.`,
+      saveCurrent: 'Guardar actual',
+      presetCount: (n) => `${n} guardados`,
+      emptyPresets: 'Aún no hay preajustes. Ajusta el tempo y toca «Guardar actual».',
+    },
+    de: {
+      appName: 'Ticktone',
+      start: 'Starten', stop: 'Stoppen',
+      dotsNote: 'Schläge antippen: Akzent / Normal / Stumm',
+      tempo: 'Tempo', signature: 'Taktart', subdivision: 'Unterteilung', sound: 'Klang',
+      options: 'Optionen', practice: 'Übungshilfen', presets: 'Voreinstellungen',
+      active: 'Aktiv', commonSig: 'Üblich', running: 'Läuft',
+      subdivisionItems: ['Keine', 'Achtel', 'Triole', 'Sechzehntel'],
+      soundItems: ['Klassik', 'Elektro', 'Holz'],
+      muteVisual: 'Stumm (nur visuell)', haptics: 'Haptik',
+      perfLock: 'Auftrittssperre (fixiert)',
+      countIn: 'Einzähler',
+      countInItems: ['Aus', '1 Takt', '2 Takte'],
+      tempoTraining: 'Tempo-Training', targetTempo: 'Zieltempo',
+      everyMeasures: (n) => `Alle ${n} Takte`,
+      stepPer: (n) => `${n} BPM pro Schritt`,
+      hint: (bpm, per, step, target) => `Ab ${bpm} BPM, +${step} alle ${per} Takte bis ${target} BPM.`,
+      saveCurrent: 'Speichern',
+      presetCount: (n) => `${n} gespeichert`,
+      emptyPresets: 'Noch keine Voreinstellungen. Tempo einstellen, dann „Speichern“ tippen.',
+    },
+    fr: {
+      appName: 'Ticktone',
+      start: 'Démarrer', stop: 'Arrêter',
+      dotsNote: 'Touchez les temps : Accent / Normal / Muet',
+      tempo: 'Tempo', signature: 'Mesure', subdivision: 'Subdivision', sound: 'Son',
+      options: 'Options', practice: 'Aides à la pratique', presets: 'Préréglages',
+      active: 'Actif', commonSig: 'Courante', running: 'En cours',
+      subdivisionItems: ['Aucun', 'Croche', 'Triolet', 'Double croche'],
+      soundItems: ['Classique', 'Électro', 'Bois'],
+      muteVisual: 'Muet (visuel seul)', haptics: 'Retour haptique',
+      perfLock: 'Verrou de scène',
+      countIn: 'Décompte',
+      countInItems: ['Non', '1 mesure', '2 mesures'],
+      tempoTraining: 'Entraînement au tempo', targetTempo: 'Tempo cible',
+      everyMeasures: (n) => `Toutes les ${n} mesures`,
+      stepPer: (n) => `${n} BPM par palier`,
+      hint: (bpm, per, step, target) => `De ${bpm} BPM, +${step} toutes les ${per} mesures, jusqu’à ${target} BPM.`,
+      saveCurrent: 'Enregistrer',
+      presetCount: (n) => `${n} enregistrés`,
+      emptyPresets: 'Aucun préréglage. Réglez le tempo, puis touchez « Enregistrer ».',
+    },
+    pt: {
+      appName: 'Ticktone',
+      start: 'Iniciar', stop: 'Parar',
+      dotsNote: 'Toque nos pulsos: Acento / Normal / Mudo',
+      tempo: 'Tempo', signature: 'Compasso', subdivision: 'Subdivisão', sound: 'Som',
+      options: 'Opções', practice: 'Auxílios de prática', presets: 'Predefinições',
+      active: 'Ativo', commonSig: 'Comum', running: 'Em execução',
+      subdivisionItems: ['Nenhuma', 'Colcheia', 'Tercina', 'Semicolcheia'],
+      soundItems: ['Clássico', 'Eletrônico', 'Madeira'],
+      muteVisual: 'Mudo (só visual)', haptics: 'Vibração',
+      perfLock: 'Bloqueio de palco',
+      countIn: 'Contagem inicial',
+      countInItems: ['Não', '1 compasso', '2 compassos'],
+      tempoTraining: 'Treino de tempo', targetTempo: 'Tempo alvo',
+      everyMeasures: (n) => `A cada ${n} compassos`,
+      stepPer: (n) => `${n} BPM por passo`,
+      hint: (bpm, per, step, target) => `De ${bpm} BPM, +${step} a cada ${per} compassos, até ${target} BPM.`,
+      saveCurrent: 'Salvar atual',
+      presetCount: (n) => `${n} salvos`,
+      emptyPresets: 'Ainda não há predefinições. Ajuste o tempo e toque em “Salvar atual”.',
+    },
+    ko: {
+      appName: 'Ticktone',
+      start: '시작', stop: '정지',
+      dotsNote: '박을 탭: 강 / 보통 / 뮤트',
+      tempo: '템포', signature: '박자', subdivision: '세분', sound: '음색',
+      options: '옵션', practice: '연습 지원', presets: '프리셋',
+      active: '사용 중', commonSig: '기본', running: '재생 중',
+      subdivisionItems: ['없음', '8분', '셋잇단', '16분'],
+      soundItems: ['클래식', '전자', '우드'],
+      muteVisual: '뮤트(화면만)', haptics: '햅틱',
+      perfLock: '공연 잠금(재생 중 고정)',
+      countIn: '카운트인',
+      countInItems: ['끔', '1마디', '2마디'],
+      tempoTraining: '템포 트레이닝', targetTempo: '목표 템포',
+      everyMeasures: (n) => `${n}마디마다`,
+      stepPer: (n) => `1회 ${n} BPM`,
+      hint: (bpm, per, step, target) => `${bpm} BPM에서 ${per}마디마다 +${step}, ${target} BPM까지.`,
+      saveCurrent: '현재 설정 저장',
+      presetCount: (n) => `${n}개`,
+      emptyPresets: '프리셋이 없습니다. 템포를 설정한 뒤 「현재 설정 저장」을 탭하세요.',
+    },
     en: {
       appName: 'Ticktone',
       start: 'Start', stop: 'Stop',
@@ -92,12 +197,7 @@
     },
   };
 
-  const pack = (cfg) => {
-    if (cfg.lang === 'en') return PACKS.en;
-    if (cfg.lang === 'hant') return PACKS.hant;
-    if (cfg.lang === 'ja') return PACKS.ja;
-    return PACKS.zh;
-  };
+  const pack = (cfg) => PACKS[cfg.lang] || PACKS.zh;
 
   const ICON = {
     gear: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1.03 1.56V21a2 2 0 1 1-4 0v-.09a1.7 1.7 0 0 0-1.1-1.56 1.7 1.7 0 0 0-1.88.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.6 15a1.7 1.7 0 0 0-1.56-1.03H3a2 2 0 1 1 0-4h.09A1.7 1.7 0 0 0 4.6 8.9a1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.7 1.7 0 0 0 9 4.6a1.7 1.7 0 0 0 1.03-1.56V3a2 2 0 1 1 4 0v.09A1.7 1.7 0 0 0 15 4.6a1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.7 1.7 0 0 0 19.4 9v.03c.12.64.7 1.03 1.56 1.03H21a2 2 0 1 1 0 4h-.09a1.7 1.7 0 0 0-1.51 1z"/></svg>',

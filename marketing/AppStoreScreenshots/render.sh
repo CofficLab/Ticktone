@@ -1,20 +1,25 @@
 #!/bin/zsh
-# Render Ticktone App Store posters (zh-Hans, zh-Hant, ja and en).
+# Render Ticktone App Store posters for every language.
 # Poster sources live in ../src; outputs are written next to this script.
-#   mac-hans/ mac-hant/ mac-ja/ mac-en/         2880 × 1800   (macOS 16:10)
-#   ios-hans/ ios-hant/ ios-ja/ ios-en/         1320 × 2868   (iPhone 6.9", optional large-display slot)
-#   ios-medium-hans/ ios-medium-hant/ ios-medium-ja/ ios-medium-en/  1206 × 2622  (iPhone 6.3", required ASC slot)
-#   ipad-hans/ ipad-hant/ ipad-ja/ ipad-en/      2064 × 2752   (iPad 13")
+#   mac-<lang>/                 2880 × 1800   (macOS 16:10)
+#   ios-<lang>/                 1320 × 2868   (iPhone 6.9", optional large-display slot)
+#   ios-medium-<lang>/          1206 × 2622   (iPhone 6.3", required ASC slot)
+#   ipad-<lang>/                2064 × 2752   (iPad 13")
+# <lang> is one of hans hant ja en es de fr pt ko.
 set -euo pipefail
 
 cd "$(dirname "$0")"
 
 CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+# Isolated profile so renders don't collide with a running Chrome instance.
+PROFILE="$(mktemp -d)"
+trap 'rm -rf "$PROFILE"' EXIT
 
 render() {
   local name="$1" srcdir="$2" outdir="$3" w="$4" h="$5"
   mkdir -p "$outdir"
   "$CHROME" --headless=new --disable-gpu --hide-scrollbars \
+    --user-data-dir="$PROFILE" --no-first-run --no-default-browser-check \
     --force-device-scale-factor=1 --window-size="${w},${h}" \
     --virtual-time-budget=4000 \
     --screenshot="${outdir}/${name}.png" \
@@ -22,65 +27,21 @@ render() {
 }
 
 posters=(01-overview 02-tempo 03-signature 04-accent 05-practice 06-presets)
+langs=(hans hant ja en es de fr pt ko)
 
-for name in $posters; do
-  render "$name" hans/mac mac-hans 2880 1800
-  echo "rendered mac-hans/${name}.png"
-done
-
-for name in $posters; do
-  render "$name" hans/ios ios-hans 1320 2868
-  echo "rendered ios-hans/${name}.png"
-done
-
-for name in $posters; do
-  render "$name" hans/ipad ipad-hans 2064 2752
-  echo "rendered ipad-hans/${name}.png"
-done
-
-for name in $posters; do
-  render "$name" en/mac mac-en 2880 1800
-  echo "rendered mac-en/${name}.png"
-done
-
-for name in $posters; do
-  render "$name" en/ios ios-en 1320 2868
-  echo "rendered ios-en/${name}.png"
-done
-
-for name in $posters; do
-  render "$name" en/ipad ipad-en 2064 2752
-  echo "rendered ipad-en/${name}.png"
-done
-
-for name in $posters; do
-  render "$name" hant/mac mac-hant 2880 1800
-  echo "rendered mac-hant/${name}.png"
-done
-
-for name in $posters; do
-  render "$name" hant/ios ios-hant 1320 2868
-  echo "rendered ios-hant/${name}.png"
-done
-
-for name in $posters; do
-  render "$name" hant/ipad ipad-hant 2064 2752
-  echo "rendered ipad-hant/${name}.png"
-done
-
-for name in $posters; do
-  render "$name" ja/mac mac-ja 2880 1800
-  echo "rendered mac-ja/${name}.png"
-done
-
-for name in $posters; do
-  render "$name" ja/ios ios-ja 1320 2868
-  echo "rendered ios-ja/${name}.png"
-done
-
-for name in $posters; do
-  render "$name" ja/ipad ipad-ja 2064 2752
-  echo "rendered ipad-ja/${name}.png"
+for lang in $langs; do
+  for name in $posters; do
+    render "$name" "$lang/mac" "mac-$lang" 2880 1800
+    echo "rendered mac-$lang/${name}.png"
+  done
+  for name in $posters; do
+    render "$name" "$lang/ios" "ios-$lang" 1320 2868
+    echo "rendered ios-$lang/${name}.png"
+  done
+  for name in $posters; do
+    render "$name" "$lang/ipad" "ipad-$lang" 2064 2752
+    echo "rendered ipad-$lang/${name}.png"
+  done
 done
 
 # App Store Connect requires the "iPhone with Dynamic Island (medium display)" slot
@@ -90,7 +51,9 @@ python3 - <<'PY'
 from pathlib import Path
 from PIL import Image
 
-for src, dst in (("ios-hans", "ios-medium-hans"), ("ios-hant", "ios-medium-hant"), ("ios-ja", "ios-medium-ja"), ("ios-en", "ios-medium-en")):
+langs = ("hans", "hant", "ja", "en", "es", "de", "fr", "pt", "ko")
+for lang in langs:
+    src, dst = f"ios-{lang}", f"ios-medium-{lang}"
     dst_dir = Path(dst)
     dst_dir.mkdir(exist_ok=True)
     for p in sorted(Path(src).glob("*.png")):
