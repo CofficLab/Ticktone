@@ -198,7 +198,17 @@
 				"zh-Hans",
 				"zh-Hant",
 				"zh-TW",
-			);
+							ar,
+				id,
+				it,
+				nl,
+				pl,
+				"pt-BR",
+				ru,
+				th,
+				tr,
+				vi,
+);
 			mainGroup = 2A5E1EE9D2C5E98B5F327BC1;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
