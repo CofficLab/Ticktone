@@ -1,0 +1,1 @@
+Ticktone 1.0'a hoş geldiniz: Vuruş temposu, vurgu desenleri, tempo eğitimi, ön ayarlar ve üç tıklama ses seti içeren, örnekleme doğruluğunda bir metronom. Tamamen çevrimdışı; hesap gerekmez.

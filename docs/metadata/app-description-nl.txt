@@ -1,0 +1,23 @@
+Ticktone - Nauwkeurige metronoom om te oefenen
+
+Een nauwkeurige, native metronoom voor macOS en iOS. Ticktone draait volledig op het apparaat: geen account, geen netwerk, geen analyses – alleen een gestage klik waarop u kunt vertrouwen.
+
+Belangrijkste kenmerken
+• Sample-accurate engine: een speciaal audioweergavepad zorgt ervoor dat de klik stabiel blijft, zelfs onder belasting van de gebruikersinterface
+• Tempo 30–300 BPM met Italiaanse tempomarkeringen, tap tempo en tempo lock
+• Maatsoorten en onderverdelingen — tellen per maat, maateenheid, dubbele/drievoudige/viervoudige onderverdelingen
+• Accentpatronen — cyclus zwak/normaal/accent/dempen voor elke tel
+• Oefenhulpmiddelen — aftelmaten, tempotraining met doel-BPM en stapgrootte, visuele flits en haptiek
+• Voorinstellingen — volledige configuraties opslaan en oproepen
+• Slinger- en slagindicatoren die uw geconfigureerde patroon volgen
+• Drie klikgeluidsets (Klassiek, Elektronisch, Hout) met instelbaar volume
+
+Waarom Ticktone?
+
+Veel metronomen dwalen af ​​als het scherm druk wordt, of begraven eenvoudige oefentools achter accounts en abonnementen. Ticktone houdt de timing-engine op een speciaal audiopad, zodat de klik solide blijft terwijl je scrollt, van preset wisselt of van tempo traint. Alles is inbegrepen vanaf de eerste lancering: geen aanmelding, geen advertenties, geen tracking.
+
+Perfect voor
+• Instrumentalisten die een vaste maat opbouwen — piano, gitaar, viool, drums en meer
+• Studenten oefenen met tempoopdrachten van een docent
+• Docenten demonstreren ritmepatronen met accenten en onderverdelingen
+• Iedereen die een schone, native metronoom wil die offline werkt

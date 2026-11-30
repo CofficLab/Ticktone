@@ -1,0 +1,23 @@
+Ticktone - Alıştırma için Hassas Metronom
+
+MacOS ve iOS için hassas, yerel bir metronom. Ticktone tamamen cihaz üzerinde çalışır: hesap yok, ağ yok, analiz yok; yalnızca güvenebileceğiniz sabit bir tıklama.
+
+Temel Özellikler
+• Örnekleme açısından doğru motor — özel bir ses işleme yolu, kullanıcı arayüzü yükü altında bile tıklamanın sabit kalmasını sağlar
+• İtalyan tempo işaretleri, kademe temposu ve tempo kilidiyle Tempo 30–300 BPM
+• Zaman işaretleri ve alt bölümler — ölçü başına vuruş, vuruş birimi, ikili / üçlü / dörtlü alt bölümler
+• Vurgu kalıpları — her vuruş için zayıf / normal / vurgulu / sessiz döngüsü
+• Alıştırma araçları — sayım ölçüleri, hedef BPM ve adım boyutuyla tempo eğitimi, görsel flaş ve dokunsal özellikler
+• Ön ayarlar — tüm konfigürasyonları kaydedin ve geri çağırın
+• Yapılandırılmış düzeninizi takip eden sarkaç ve vuruş göstergeleri
+• Ayarlanabilir ses seviyesine sahip üç tıklamalı ses seti (Klasik, Elektronik, Ahşap)
+
+Neden Ticktone?
+
+Çoğu metronom, ekran meşgul olduğunda kayar veya basit pratik araçlarını hesapların ve aboneliklerin arkasına gömer. Ticktone, zamanlama motorunu özel bir ses yolunda tutar, böylece siz kaydırma yaparken, ön ayarları değiştirirken veya tempoyu çalıştırırken tıklama çok sağlam kalır. İlk lansmandan itibaren her şey dahildir; oturum açma yok, reklam yok, izleme yok.
+
+İçin mükemmel
+• Düzenli zaman yaratan çalgıcılar — piyano, gitar, keman, davul ve daha fazlası
+• Öğrenciler bir öğretmenin tempo ödevleriyle pratik yapar
+• Öğretmenlerin vurgular ve alt bölümlerle ritim kalıplarını göstermesi
+• Çevrimdışı çalışan, temiz, yerel bir metronom isteyen herkes

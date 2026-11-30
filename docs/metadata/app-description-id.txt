@@ -1,0 +1,23 @@
+Ticktone - Metronom yang Tepat untuk Latihan
+
+Metronom asli yang presisi untuk macOS dan iOS. Ticktone berjalan sepenuhnya di perangkat: tanpa akun, tanpa jaringan, tanpa analitik — cukup klik stabil yang dapat Anda percayai.
+
+Fitur Utama
+• Mesin dengan sampel akurat — jalur render audio khusus menjaga klik tetap stabil bahkan saat UI dimuat
+• Tempo 30–300 BPM dengan tanda tempo Italia, tap tempo, dan kunci tempo
+• Tanda birama dan subdivisinya — ketukan per birama, satuan ketukan, subdivisi duple / triple / quadruple
+• Pola aksen — siklus lemah / normal / aksen / bisu untuk setiap ketukan
+• Alat latihan — hitungan hitungan, latihan tempo dengan target BPM dan ukuran langkah, visual flash, dan haptik
+• Preset — menyimpan dan memanggil kembali konfigurasi lengkap
+• Pendulum dan indikator ketukan yang mengikuti pola yang Anda konfigurasi
+• Set suara tiga klik (Klasik, Elektronik, Kayu) dengan volume yang dapat disesuaikan
+
+Mengapa Tik Tone?
+
+Banyak metronom yang melayang ketika layar menjadi sibuk, atau mengubur alat latihan sederhana di belakang akun dan langganan. Ticktone menjaga mesin pengatur waktu pada jalur audio khusus, sehingga klik tetap solid saat Anda menggulir, mengganti preset, atau melatih tempo. Semuanya sudah disertakan sejak peluncuran pertama — tanpa proses masuk, tanpa iklan, tanpa pelacakan.
+
+Sempurna Untuk
+• Para instrumentalis membangun tempo yang stabil — piano, gitar, biola, drum, dan banyak lagi
+• Siswa berlatih dengan tugas tempo guru
+• Guru mendemonstrasikan pola ritme dengan aksen dan subdivisi
+• Siapa pun yang menginginkan metronom asli dan bersih yang berfungsi offline

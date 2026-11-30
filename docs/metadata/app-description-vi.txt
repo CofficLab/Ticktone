@@ -1,0 +1,23 @@
+Ticktone - Máy đếm nhịp chính xác để luyện tập
+
+Một máy đếm nhịp tự nhiên, chính xác dành cho macOS và iOS. Ticktone chạy hoàn toàn trên thiết bị: không cần tài khoản, không mạng, không phân tích — chỉ cần một cú nhấp chuột ổn định là bạn có thể tin tưởng.
+
+Các tính năng chính
+• Công cụ lấy mẫu chính xác — đường dẫn kết xuất âm thanh chuyên dụng giúp nhấp chuột ổn định ngay cả khi tải giao diện người dùng
+• Nhịp độ 30–300 BPM với dấu nhịp độ tiếng Ý, nhịp độ nhấn và khóa nhịp độ
+• Ký hiệu thời gian và phân chia — nhịp trên mỗi ô nhịp, đơn vị nhịp, phân chia đôi / ba / bốn
+• Mẫu giọng — chu kỳ yếu / bình thường / giọng / tắt tiếng cho mỗi nhịp
+• Công cụ thực hành — các biện pháp đếm, luyện tập nhịp độ với BPM mục tiêu và kích thước bước, ánh sáng trực quan và xúc giác
+• Cài đặt trước — lưu và gọi lại các cấu hình hoàn chỉnh
+• Các chỉ báo con lắc và nhịp theo mẫu đã định cấu hình của bạn
+• Bộ âm thanh ba click (Cổ điển, Điện tử, Gỗ) có thể điều chỉnh âm lượng
+
+Tại sao lại là Ticktone?
+
+Nhiều máy đếm nhịp bị lệch khi màn hình bận hoặc chôn vùi các công cụ luyện tập đơn giản đằng sau các tài khoản và đăng ký. Ticktone duy trì công cụ định thời gian trên một đường dẫn âm thanh chuyên dụng, do đó, tiếng nhấp chuột vẫn ổn định trong khi bạn cuộn, chuyển đổi cài đặt trước hoặc luyện tập nhịp độ. Mọi thứ đều được bao gồm ngay từ lần ra mắt đầu tiên — không cần đăng nhập, không quảng cáo, không theo dõi.
+
+Hoàn hảo cho
+• Các nghệ sĩ chơi nhạc cụ xây dựng thời gian ổn định — piano, guitar, violin, trống, v.v.
+• Học sinh luyện tập theo bài tập nhịp độ của giáo viên
+• Giáo viên thể hiện các mẫu nhịp điệu có trọng âm và phân chia
+• Bất kỳ ai muốn có một máy đếm nhịp tự nhiên, sạch sẽ, hoạt động ngoại tuyến

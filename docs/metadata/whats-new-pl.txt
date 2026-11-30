@@ -1,0 +1,1 @@
+Witamy w Ticktone 1.0: metronom z dokładnością do sampli z tempem nabijania, wzorami akcentów, treningiem tempa, ustawieniami wstępnymi i zestawami dźwięków z trzema kliknięciami. Całkowicie offline — nie wymaga konta.

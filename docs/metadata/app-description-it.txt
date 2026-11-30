@@ -1,0 +1,23 @@
+Ticktone: metronomo preciso per esercitarsi
+
+Un metronomo preciso e nativo per macOS e iOS. Ticktone funziona interamente sul dispositivo: nessun account, nessuna rete, nessuna analisi: solo un clic costante di cui ti puoi fidare.
+
+Caratteristiche principali
+• Motore accurato al campione: un percorso di rendering audio dedicato mantiene il clic stabile anche sotto carico dell'interfaccia utente
+• Tempo 30–300 BPM con indicazioni del tempo italiano, tap tempo e blocco del tempo
+• Indicazioni di tempo e suddivisioni: battute per misura, unità di battuta, suddivisioni doppie/triple/quadruple
+• Modelli di accento: ciclo debole/normale/accento/muto per ogni battuta
+• Strumenti pratici: misure di conteggio, allenamento sul tempo con BPM target e dimensione del passo, flash visivo e tattile
+• Preimpostazioni: salva e richiama configurazioni complete
+• Indicatori del pendolo e del battito che seguono il modello configurato
+• Tre set di suoni di clic (classico, elettronico, legno) con volume regolabile
+
+Perché Ticktone?
+
+Molti metronomi vanno alla deriva quando lo schermo è occupato o seppelliscono semplici strumenti pratici dietro account e abbonamenti. Ticktone mantiene il motore di temporizzazione su un percorso audio dedicato, quindi il clic rimane solido mentre scorri, cambi i preset o alleni il tempo. Tutto è incluso fin dal primo lancio: nessun accesso, nessuna pubblicità, nessun tracciamento.
+
+Perfetto per
+• Strumentisti che costruiscono tempi costanti: pianoforte, chitarra, violino, batteria e altro ancora
+• Studenti che si esercitano con il tempo assegnato dall'insegnante
+• Insegnanti che dimostrano schemi ritmici con accenti e suddivisioni
+• Chiunque desideri un metronomo pulito e nativo che funzioni offline

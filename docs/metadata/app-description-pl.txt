@@ -1,0 +1,23 @@
+Ticktone — precyzyjny metronom do ćwiczeń
+
+Precyzyjny, natywny metronom dla systemów macOS i iOS. Ticktone działa całkowicie na urządzeniu: bez konta, bez sieci, bez analiz — wystarczy jedno kliknięcie, któremu możesz zaufać.
+
+Kluczowe funkcje
+• Silnik wiernie odtwarzający próbki — dedykowana ścieżka renderowania dźwięku zapewnia stabilność kliknięcia nawet przy obciążeniu interfejsu użytkownika
+• Tempo 30–300 BPM z włoskimi oznaczeniami tempa, tempem nabijania i blokadą tempa
+• Metrum i podziały — uderzenia na takt, jednostka rytmu, podziały podwójne/potrójne/poczwórne
+• Wzory akcentów — cykl słaby/normalny/akcent/wyciszenie dla każdego uderzenia
+• Narzędzia do ćwiczeń — pomiary odliczania, trening tempa z docelowym BPM i wielkością kroku, błysk wzrokowy i wrażenia dotykowe
+• Ustawienia wstępne — zapisywanie i przywoływanie kompletnych konfiguracji
+• Wskaźniki wahadła i rytmu podążające za skonfigurowanym wzorem
+• Trzy zestawy dźwięków typu klik (klasyczny, elektroniczny, drewniany) z regulowaną głośnością
+
+Dlaczego Tiktone?
+
+Wiele metronomów dryfuje, gdy ekran jest zajęty, lub chowa proste narzędzia do ćwiczeń za kontami i subskrypcjami. Ticktone utrzymuje silnik synchronizacji na dedykowanej ścieżce audio, dzięki czemu kliknięcie pozostaje solidne podczas przewijania, przełączania ustawień wstępnych lub trenowania tempa. Wszystko jest uwzględnione od pierwszego uruchomienia — bez logowania, bez reklam i bez śledzenia.
+
+Idealny dla
+• Instrumentaliści budujący stały czas — fortepian, gitara, skrzypce, perkusja i nie tylko
+• Uczniowie ćwiczący z tempem wyznaczonym przez nauczyciela
+• Nauczyciele demonstrują wzorce rytmiczne z akcentami i podziałami
+• Każdy, kto chce czystego, natywnego metronomu działającego w trybie offline
