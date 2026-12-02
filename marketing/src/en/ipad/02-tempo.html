@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1320">
+<title>Ticktone — Tempo</title>
+<link rel="stylesheet" href="../../shared/poster.css">
+</head>
+<body class="ipad en">
+<div class="bg"></div>
+<div class="rings"></div>
+<div class="rings b"></div>
+
+<div class="copy">
+  <div class="brand-row">
+    <img class="app-icon" src="../../assets/ticktone-icon.png" alt="">
+    <span class="app-name">Ticktone</span>
+    <span class="pill">30–300 BPM</span>
+  </div>
+  <div class="rule"></div>
+  <h1>Slow practice<br>to presto</h1>
+  <div class="sub">Italian tempo markings and tap tempo<br>Locked while playing, no stray taps</div>
+</div>
+
+<div class="mobile-visual" id="app"></div>
+
+<script src="../../shared/window.js"></script>
+<script>
+renderTicktone({
+  lang: 'en',
+  bpm: 120, marking: 'Allegro', measure: 'Measure 2',
+  playing: false,
+  beats: 4, unit: 4, accents: ['accent', 'normal', 'normal', 'normal'],
+  subdivision: 0, soundSet: 0, volume: 80,
+  countIn: 0, training: false, presets: [],
+  focus: 'tempo', toast: null,
+  mobileHide: ['practice', 'presets']
+});
+</script>
+</body>
+</html>

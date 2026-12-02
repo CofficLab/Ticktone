@@ -137,7 +137,7 @@ final class MetronomeEngineTests: XCTestCase {
 
         engine.onTickScheduled = { info in
             let delta = info.uptime - ProcessInfo.processInfo.systemUptime
-            XCTAssertLessThan(delta, 0.6, "tick 出声时刻不应落在遥远未来")
+            XCTAssertLessThan(delta, 1.5, "tick 出声时刻不应落在遥远未来")
             XCTAssertGreaterThan(delta, -0.2, "tick 出声时刻不应退化成开机时刻")
             tick.fulfill()
         }

@@ -1,0 +1,130 @@
+name: Bump
+
+on:
+  push:
+    branches:
+      - pre
+      - main
+
+permissions:
+  contents: write
+
+env:
+  tag: ${{ github.event.head_commit.id }}
+
+jobs:
+  verify:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: 验证各 Swift 包测试
+        run: ./scripts/test-all-packages.sh
+      - name: 验证脚本回归测试
+        run: |
+          bash scripts/tests/test-bump-version.sh
+          bash scripts/tests/test-shell-scripts.sh
+
+  bump:
+    needs: verify
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 0
+      - name: Calculate Next Version
+        id: version
+        run: |
+          chmod +x .github/scripts/bump-version.sh
+          chmod +x .github/scripts/calculate-version.sh
+
+          # 获取当前版本
+          LAST_TAG=$(git describe --tags --match "v*" --abbrev=0 2>/dev/null || echo "v0.0.0")
+          LAST_TAG="${LAST_TAG#v}"
+
+          # 计算新版本
+          NEW_VERSION=$(.github/scripts/calculate-version.sh)
+          echo "new_version=$NEW_VERSION" >> $GITHUB_ENV
+          echo "prev_version=$LAST_TAG" >> $GITHUB_ENV
+          echo "New Version: $NEW_VERSION"
+
+      - name: Update Xcode Project Version
+        run: |
+          # 更新 project.pbxproj 中的 MARKETING_VERSION（保留原有分号）
+          sed -i '' "s/MARKETING_VERSION = [^;]*/MARKETING_VERSION = ${{ env.new_version }}/" Metronome.xcodeproj/project.pbxproj
+
+      - name: 更新构建号
+        run: |
+          # 更新 project.pbxproj 中的 CURRENT_PROJECT_VERSION
+          CURRENT_BUILD=$(grep -m1 'CURRENT_PROJECT_VERSION = ' Metronome.xcodeproj/project.pbxproj | sed 's/.*CURRENT_PROJECT_VERSION = \([0-9]*\).*/\1/')
+          NEW_BUILD=$((CURRENT_BUILD + 1))
+          sed -i '' "s/CURRENT_PROJECT_VERSION = [0-9]*/CURRENT_PROJECT_VERSION = $NEW_BUILD/g" Metronome.xcodeproj/project.pbxproj
+
+      - name: 生成标签（pre 分支）
+        if: github.ref == 'refs/heads/pre'
+        run: |
+          build=$(grep -m1 'CURRENT_PROJECT_VERSION = ' Metronome.xcodeproj/project.pbxproj | sed 's/.*CURRENT_PROJECT_VERSION = \([0-9]*\).*/\1/')
+          echo "tag=p${{ env.new_version }}($build)" >> $GITHUB_ENV
+
+      - name: 生成标签（main 分支）
+        if: github.ref == 'refs/heads/main'
+        run: |
+          echo "tag=v${{ env.new_version }}" >> $GITHUB_ENV
+
+      - name: 打标签并推送到仓库
+        uses: stefanzweifel/git-auto-commit-action@v4
+        with:
+          commit_message: "ci: bump to ${{ env.new_version }}"
+          commit_user_name: GitHub Action
+          tagging_message: ${{ env.tag }}
+          push_options: "--tags"
+          branch: ${{ github.ref_name }}
+
+      - name: 输出最终摘要
+        if: always()
+        run: |
+          # 获取更新后的构建号（从 project.pbxproj 读取）
+          NEW_B_VER=$(grep -m1 'CURRENT_PROJECT_VERSION = ' Metronome.xcodeproj/project.pbxproj | sed 's/.*CURRENT_PROJECT_VERSION = \([0-9]*\).*/\1/')
+
+          echo "## ✅ 版本 Bump 完成" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "| 项目 | 详情 |" >> $GITHUB_STEP_SUMMARY
+          echo "| :--- | :--- |" >> $GITHUB_STEP_SUMMARY
+          echo "| **版本变化** | \`${{ env.prev_version }}\` → \`${{ env.new_version }}\` |" >> $GITHUB_STEP_SUMMARY
+          echo "| **构建号** | \`$NEW_B_VER\` |" >> $GITHUB_STEP_SUMMARY
+          echo "| **Git 标签** | \`${{ env.tag }}\` |" >> $GITHUB_STEP_SUMMARY
+          echo "| **分支** | \`${{ github.ref_name }}\` |" >> $GITHUB_STEP_SUMMARY
+
+
+  rebase:
+    if: github.ref == 'refs/heads/main'
+    needs:
+      - bump
+    runs-on: ubuntu-latest
+    concurrency:
+      group: sync-pre
+      cancel-in-progress: false
+    steps:
+      - name: 拉取 main 分支
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: 检查 pre 分支是否存在
+        id: check_pre
+        run: |
+          if git ls-remote --heads origin pre | grep -q refs/heads/pre; then
+            echo "exists=true" >> $GITHUB_OUTPUT
+          else
+            echo "exists=false" >> $GITHUB_OUTPUT
+          fi
+      - name: 同步 pre 分支
+        if: steps.check_pre.outputs.exists == 'true'
+        run: |
+          # 用 merge 而不是 rebase：rebase 会重写 pre 的历史，让 p* 预发布标签
+          # 指向不可达的旧提交；merge 保持历史与标签有效，且推送可以快进。
+          git checkout -B pre origin/pre
+          git merge --no-edit origin/main
+          git push origin pre

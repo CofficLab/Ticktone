@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1320">
+<title>Ticktone — Presets & Offline</title>
+<link rel="stylesheet" href="../../shared/poster.css">
+</head>
+<body class="ipad en">
+<div class="bg"></div>
+<div class="rings"></div>
+<div class="rings b"></div>
+
+<div class="copy">
+  <div class="brand-row">
+    <img class="app-icon" src="../../assets/ticktone-icon.png" alt="">
+    <span class="app-name">Ticktone</span>
+    <span class="pill">Fully Offline</span>
+  </div>
+  <div class="rule"></div>
+  <h1>Your presets,<br>one tap away</h1>
+  <div class="sub">Save and recall your go-to setups<br>No account · No network · No tracking</div>
+</div>
+
+<div class="mobile-visual" id="app"></div>
+
+<script src="../../shared/window.js"></script>
+<script>
+renderTicktone({
+  lang: 'en',
+  bpm: 90, marking: 'Andante', measure: 'Measure 1',
+  playing: false,
+  beats: 4, unit: 4, accents: ['accent', 'normal', 'normal', 'normal'],
+  subdivision: 0, soundSet: 0, volume: 80,
+  countIn: 0, training: false,
+  presets: [
+    { name: 'Scale Practice', bpm: 90, sig: '4/4' },
+    { name: 'Recital Piece', bpm: 120, sig: '6/8' },
+    { name: 'Slow Practice', bpm: 60, sig: '3/4' }
+  ],
+  focus: 'presets', toast: null,
+  mobileHide: ['tempo', 'signature', 'subdivision', 'sound', 'options', 'practice']
+});
+</script>
+</body>
+</html>

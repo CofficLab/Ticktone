@@ -1,0 +1,835 @@
+/* Ticktone App Store posters — warm "metronome" identity
+   mac: 2880 × 1800 · iPhone 6.9": 1320 × 2868 · iPad 13": 2064 × 2752 */
+
+:root {
+  --ink: #1c1710;
+  --ink-soft: #3d3528;
+  --muted: #776d5d;
+  --muted-2: #9b9080;
+  --amber: #d97706;
+  --amber-deep: #b45309;
+  --amber-soft: #f7e5c2;
+  --green: #059669;
+  --green-deep: #047857;
+  --red: #ef4444;
+  --card: #fffdf9;
+  --line: rgba(74, 58, 30, 0.12);
+  --serif: "Songti SC", "Noto Serif SC", "Source Han Serif SC", serif;
+  --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  position: relative;
+  overflow: hidden;
+  font-family: var(--sans);
+  color: var(--ink);
+  background: #fbf7ed;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+}
+
+body.mac { width: 2880px; height: 1800px; }
+body.ios { width: 1320px; height: 2868px; }
+body.ipad { width: 2064px; height: 2752px; }
+
+/* ===================== Background ===================== */
+
+.bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(1520px 1120px at 90% 94%, rgba(236, 162, 46, 0.42), rgba(236, 162, 46, 0) 62%),
+    radial-gradient(1080px 900px at 104% 32%, rgba(244, 190, 92, 0.26), rgba(244, 190, 92, 0) 70%),
+    radial-gradient(1000px 860px at 2% 106%, rgba(120, 156, 116, 0.16), rgba(120, 156, 116, 0) 68%),
+    linear-gradient(152deg, #fdfbf4 0%, #fbf6ea 38%, #f7efdb 60%, #f1e3c2 82%, #ead8ac 100%);
+}
+
+.rings {
+  position: absolute;
+  right: -220px;
+  top: -180px;
+  width: 1100px;
+  height: 1100px;
+  border-radius: 50%;
+  border: 1px solid rgba(180, 83, 9, 0.08);
+  box-shadow:
+    inset 0 0 0 160px rgba(217, 119, 6, 0.03),
+    inset 0 0 0 320px rgba(217, 119, 6, 0.025);
+  pointer-events: none;
+}
+
+.rings.b {
+  right: auto;
+  left: -420px;
+  top: auto;
+  bottom: -460px;
+  width: 1250px;
+  height: 1250px;
+  opacity: 0.7;
+}
+
+/* ===================== Left copy ===================== */
+
+.copy {
+  position: absolute;
+  z-index: 4;
+}
+
+body.mac .copy { left: 148px; top: 470px; width: 1040px; }
+body.ios .copy { left: 86px; top: 128px; width: 1148px; }
+body.ipad .copy { left: 120px; top: 150px; width: 1824px; }
+
+.brand-row { display: flex; align-items: center; }
+
+.brand-row .app-icon {
+  border-radius: 22%;
+  box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.92), 0 16px 34px rgba(96, 62, 16, 0.24);
+}
+
+body.mac .brand-row .app-icon { width: 84px; height: 84px; }
+body.ios .brand-row .app-icon { width: 96px; height: 96px; }
+body.ipad .brand-row .app-icon { width: 104px; height: 104px; }
+
+.brand-row .app-name {
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: #171208;
+}
+
+body.mac .brand-row .app-name { margin-left: 26px; font-size: 46px; }
+body.ios .brand-row .app-name { margin-left: 28px; font-size: 54px; }
+body.ipad .brand-row .app-name { margin-left: 30px; font-size: 58px; }
+
+.brand-row .pill {
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.62);
+  border: 1px solid rgba(180, 83, 9, 0.16);
+  color: var(--amber-deep);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  backdrop-filter: blur(6px);
+}
+
+body.mac .brand-row .pill { margin-left: 30px; padding: 11px 28px; font-size: 27px; }
+body.ios .brand-row .pill { margin-left: 30px; padding: 11px 28px; font-size: 29px; }
+body.ipad .brand-row .pill { margin-left: 32px; padding: 12px 30px; font-size: 31px; }
+
+.rule {
+  border-radius: 5px;
+  background: linear-gradient(90deg, var(--amber), #f0a53a);
+}
+
+body.mac .copy .rule { width: 116px; height: 8px; margin: 36px 0 0 2px; }
+body.ios .copy .rule { width: 124px; height: 9px; margin: 38px 0 0 2px; }
+body.ipad .copy .rule { width: 132px; height: 10px; margin: 40px 0 0 2px; }
+
+.copy h1 {
+  font-family: var(--serif);
+  font-weight: 700;
+  color: #15100a;
+  letter-spacing: 0.012em;
+}
+
+body.mac .copy h1 { margin-top: 104px; font-size: 118px; line-height: 1.16; }
+body.ios .copy h1 { margin-top: 74px; font-size: 100px; line-height: 1.2; }
+body.ipad .copy h1 { margin-top: 84px; font-size: 112px; line-height: 1.2; }
+
+.copy .sub {
+  color: var(--muted);
+  letter-spacing: 0.05em;
+}
+
+body.mac .copy .sub { margin-top: 48px; font-size: 33px; line-height: 1.82; }
+body.ios .copy .sub { margin-top: 40px; font-size: 33px; line-height: 1.75; }
+body.ipad .copy .sub { margin-top: 44px; font-size: 35px; line-height: 1.75; }
+
+/* ===================== macOS menu bar ===================== */
+
+.menubar {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  padding: 0 44px;
+  gap: 56px;
+  font-size: 29px;
+  color: #221c12;
+  background: rgba(253, 250, 242, 0.55);
+  border-bottom: 1px solid rgba(74, 58, 30, 0.08);
+  z-index: 5;
+}
+
+.menubar .brand { display: flex; align-items: center; gap: 18px; }
+.menubar .appname { font-weight: 600; }
+.menubar .spacer { flex: 1; }
+.menubar .status { display: flex; align-items: center; gap: 30px; }
+.menubar .clock { color: #14100a; font-weight: 500; font-variant-numeric: tabular-nums; }
+
+/* ===================== macOS window ===================== */
+
+.visual {
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+body.mac .visual { left: 1240px; right: 140px; top: 100px; bottom: 100px; }
+
+.window {
+  border: 1px solid rgba(84, 62, 24, 0.14);
+  border-radius: 22px;
+  background: var(--card);
+  box-shadow:
+    0 64px 150px rgba(84, 54, 14, 0.34),
+    0 14px 34px rgba(40, 26, 8, 0.12),
+    0 0 0 1px rgba(255, 255, 255, 0.6) inset;
+  overflow: hidden;
+}
+
+body.mac .window { width: 1500px; }
+
+.titlebar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 0 26px;
+  background: linear-gradient(180deg, #fcf9f2, #f4ecdb);
+  border-bottom: 1px solid rgba(74, 58, 30, 0.1);
+}
+
+body.mac .titlebar { height: 66px; }
+
+.traffic { display: flex; gap: 13px; }
+.traffic i { width: 18px; height: 18px; border-radius: 50%; display: block; }
+.traffic .r { background: #ff5f57; }
+.traffic .y { background: #febc2e; }
+.traffic .g { background: #28c840; }
+
+.titlebar .title {
+  position: absolute;
+  left: 0; right: 0;
+  text-align: center;
+  font-weight: 600;
+  color: #473d2e;
+  letter-spacing: 0.01em;
+}
+
+body.mac .titlebar .title { font-size: 27px; }
+
+.titlebar .tb-actions { margin-left: auto; display: flex; gap: 22px; color: #8a7f6d; }
+
+/* ===================== App layout ===================== */
+
+.window-body {
+  display: flex;
+  align-items: stretch;
+  background: var(--card);
+}
+
+body.mac .window-body { padding: 34px 42px 30px; gap: 38px; }
+
+.stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  justify-content: flex-start;
+}
+
+body.mac .stage { flex: 1; gap: 24px; justify-content: space-between; padding: 26px 0 12px; }
+
+.readout { display: flex; flex-direction: column; align-items: center; }
+
+.bpm {
+  font-weight: 200;
+  line-height: 1;
+  letter-spacing: -0.01em;
+  color: #13100a;
+  font-variant-numeric: tabular-nums;
+}
+
+body.mac .bpm { font-size: 218px; }
+
+.marking {
+  color: var(--muted-2);
+  font-variant-numeric: tabular-nums;
+}
+
+body.mac .marking { margin-top: 12px; font-size: 25px; }
+
+.measure {
+  color: #ab9f8c;
+  font-variant-numeric: tabular-nums;
+}
+
+body.mac .measure { margin-top: 4px; font-size: 22px; }
+
+.pendulum { width: 100%; }
+.pendulum svg { width: 100%; height: 100%; display: block; }
+
+body.mac .pendulum { height: 460px; }
+
+.dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+body.mac .dots { gap: 22px; }
+
+.dot {
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+body.mac .dot { width: 28px; height: 28px; }
+body.mac .dot.first { width: 40px; height: 40px; }
+
+.dot.accent { background: rgba(239, 68, 68, 0.62); }
+.dot.normal { background: rgba(150, 140, 122, 0.55); }
+.dot.muted { background: transparent; border: 2px solid rgba(150, 140, 122, 0.6); opacity: 0.6; }
+.dot.accent.lit { background: var(--red); }
+.dot.normal.lit { background: var(--green); }
+
+.dots-focus-wrap { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+
+.dots-note {
+  font-size: 22px;
+  color: var(--amber-deep);
+  background: var(--amber-soft);
+  border-radius: 999px;
+  padding: 8px 20px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.play {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  width: 100%;
+  border-radius: 18px;
+  background: linear-gradient(180deg, #0ba576, var(--green));
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 14px 30px rgba(5, 150, 105, 0.28);
+}
+
+body.mac .play { height: 108px; font-size: 36px; }
+
+.play svg { width: 0.8em; height: 0.8em; fill: #fff; }
+
+/* ===================== Control panel ===================== */
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  border-left: 1px solid var(--line);
+}
+
+body.mac .panel { width: 500px; padding-left: 38px; }
+
+.sec {
+  position: relative;
+  border-bottom: 1px solid rgba(74, 58, 30, 0.07);
+}
+
+body.mac .sec { padding: 13px 0; }
+.sec:last-child { border-bottom: none; }
+
+.sec-head { display: flex; align-items: center; }
+.sec-head .summary { margin-left: auto; color: var(--muted-2); font-variant-numeric: tabular-nums; }
+
+.sec-head h3 {
+  font-weight: 600;
+  color: var(--ink-soft);
+  letter-spacing: 0.01em;
+}
+
+body.mac .sec-head h3 { font-size: 26px; }
+body.mac .sec-head .summary { font-size: 22px; }
+
+.badge {
+  margin-left: 14px;
+  border-radius: 8px;
+  background: rgba(217, 119, 6, 0.14);
+  color: var(--amber-deep);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+body.mac .badge { padding: 5px 13px; font-size: 20px; }
+
+.badge.green { background: rgba(5, 150, 105, 0.13); color: var(--green-deep); }
+
+.sec.focus {
+  border-radius: 14px;
+  background: linear-gradient(180deg, rgba(247, 205, 120, 0.28), rgba(247, 225, 178, 0.1));
+  box-shadow: 0 0 0 1px rgba(217, 119, 6, 0.3);
+  border-bottom-color: transparent;
+}
+
+body.mac .sec.focus { margin-left: -18px; margin-right: -18px; padding-left: 18px; padding-right: 18px; }
+body.ios .sec.focus { margin-left: -18px; margin-right: -18px; padding-left: 18px; padding-right: 18px; }
+
+/* Slider row */
+
+.slider-row { display: flex; align-items: center; }
+body.mac .slider-row { gap: 14px; margin-top: 10px; }
+
+.iconbtn {
+  border: 1px solid rgba(74, 58, 30, 0.13);
+  background: #f6f0e3;
+  color: #6b6051;
+  border-radius: 12px;
+  font-weight: 500;
+}
+
+body.mac .iconbtn { width: 56px; height: 56px; font-size: 30px; }
+
+.slider { position: relative; flex: 1; display: flex; align-items: center; }
+
+body.mac .slider { height: 44px; }
+
+.slider::before {
+  content: "";
+  position: absolute;
+  left: 0; right: 0;
+  height: 10px;
+  border-radius: 5px;
+  background: #eae1d0;
+}
+
+.slider .fill {
+  position: absolute;
+  left: 0;
+  height: 10px;
+  border-radius: 5px;
+  background: linear-gradient(90deg, var(--green-deep), var(--green));
+}
+
+.slider .thumb {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(40, 26, 8, 0.28), 0 0 0 1px rgba(0, 0, 0, 0.06);
+  transform: translateX(-50%);
+}
+
+.tap {
+  border: none;
+  border-radius: 12px;
+  background: var(--amber-soft);
+  color: var(--amber-deep);
+  font-weight: 600;
+}
+
+body.mac .tap { width: 82px; height: 56px; font-size: 25px; }
+
+/* Menu picker */
+
+.menu-picker {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f6f0e3;
+  border: 1px solid rgba(74, 58, 30, 0.12);
+  border-radius: 12px;
+  color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
+}
+
+body.mac .menu-picker { margin-top: 12px; height: 56px; padding: 0 18px; font-size: 25px; }
+
+/* Segmented */
+
+.segmented {
+  display: flex;
+  background: #f0e9db;
+  border-radius: 12px;
+}
+
+body.mac .segmented { margin-top: 12px; padding: 4px; }
+
+.segmented span {
+  flex: 1;
+  text-align: center;
+  padding: 11px 0;
+  font-size: 22px;
+  color: #6f6455;
+  border-radius: 9px;
+  white-space: nowrap;
+}
+
+.segmented span.on {
+  background: #fff;
+  font-weight: 600;
+  color: #241d13;
+  box-shadow: 0 2px 6px rgba(40, 26, 8, 0.12);
+}
+
+/* Options */
+
+.volume-row { display: flex; align-items: center; }
+body.mac .volume-row { gap: 14px; margin-top: 10px; }
+.volume-row svg { width: 28px; height: 28px; fill: #837765; flex-shrink: 0; }
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #514737;
+}
+
+body.mac .toggle-row { margin-top: 9px; font-size: 24px; }
+
+.switch {
+  position: relative;
+  width: 62px;
+  height: 36px;
+  border-radius: 18px;
+  background: #dcd4c5;
+  flex-shrink: 0;
+}
+
+.switch::after {
+  content: "";
+  position: absolute;
+  top: 4px; left: 4px;
+  width: 28px; height: 28px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+}
+
+.switch.on { background: #34c759; }
+.switch.on::after { left: 30px; }
+
+/* Practice */
+
+.field-label { color: var(--muted-2); }
+body.mac .field-label { margin-top: 10px; font-size: 20px; }
+
+body.mac .mini-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 9px;
+  font-size: 23px;
+  color: #514737;
+}
+
+.mini-row { display: flex; align-items: center; justify-content: space-between; }
+
+.mini-row b { font-weight: 600; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+
+.stepper {
+  display: flex;
+  align-items: center;
+  border: 1px solid rgba(74, 58, 30, 0.13);
+  border-radius: 10px;
+  overflow: hidden;
+  background: #f8f3e8;
+  font-variant-numeric: tabular-nums;
+}
+
+body.mac .stepper { height: 44px; }
+body.mac .stepper .st-btn { width: 42px; text-align: center; color: #8a7f6d; font-size: 22px; }
+body.mac .stepper .st-val { width: 64px; text-align: center; font-size: 23px; color: var(--ink-soft); }
+
+.hint { color: #a29888; }
+body.mac .hint { margin-top: 8px; font-size: 19px; line-height: 1.5; }
+
+/* Presets */
+
+.sec-head .link { margin-left: auto; color: var(--amber-deep); font-weight: 600; }
+body.mac .sec-head .link { font-size: 22px; }
+
+.preset {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid rgba(74, 58, 30, 0.09);
+  border-radius: 12px;
+  background: #f8f2e6;
+}
+
+body.mac .preset { margin-top: 10px; padding: 11px 18px; }
+
+.preset b { font-weight: 600; color: var(--ink-soft); display: block; }
+body.mac .preset b { font-size: 24px; }
+.preset span { color: var(--muted-2); display: block; font-variant-numeric: tabular-nums; }
+body.mac .preset span { margin-top: 2px; font-size: 20px; }
+.preset svg { width: 22px; height: 22px; fill: #a89b87; }
+
+.empty-presets { color: var(--muted-2); }
+body.mac .empty-presets { margin-top: 12px; font-size: 22px; line-height: 1.5; }
+
+/* ===================== Toast ===================== */
+
+.toast {
+  position: absolute;
+  z-index: 6;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border-radius: 18px;
+  background: rgba(33, 27, 19, 0.94);
+  border: 1px solid rgba(240, 165, 58, 0.42);
+  box-shadow: 0 26px 60px rgba(70, 44, 10, 0.3);
+  color: #f7f2e8;
+  backdrop-filter: blur(14px);
+}
+
+body.mac .toast { top: -34px; right: 26px; padding: 16px 24px; font-size: 23px; }
+
+.toast .dot-amber {
+  width: 12px; height: 12px;
+  border-radius: 50%;
+  background: var(--amber);
+  box-shadow: 0 0 0 5px rgba(217, 119, 6, 0.18);
+}
+
+/* ===================== Mobile device ===================== */
+
+.mobile-visual { position: absolute; left: 0; right: 0; z-index: 3; }
+
+body.ios .mobile-visual { top: 800px; display: flex; justify-content: center; }
+body.ipad .mobile-visual { top: 862px; display: flex; justify-content: center; }
+
+.device {
+  position: relative;
+  background: #17130d;
+  box-shadow:
+    0 80px 170px rgba(84, 54, 14, 0.34),
+    0 18px 40px rgba(40, 26, 8, 0.14),
+    0 0 0 1px rgba(255, 255, 255, 0.28) inset;
+}
+
+body.ios .device { width: 960px; height: 2086px; border-radius: 132px; padding: 16px; transform: scale(0.95); transform-origin: top center; }
+body.ipad .device { width: 1400px; height: 1865px; border-radius: 58px; padding: 16px; transform: scale(0.94); transform-origin: top center; }
+
+.screen {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--card);
+}
+
+body.ios .screen { border-radius: 116px; }
+body.ipad .screen { border-radius: 42px; }
+
+.app-frame {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.island {
+  position: absolute;
+  top: 22px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #0a0908;
+  border-radius: 999px;
+  z-index: 8;
+}
+
+body.ios .island { width: 232px; height: 62px; }
+body.ipad .island { display: none; }
+
+.app-wrap {
+  width: 928px;
+  height: 2054px;
+  flex-shrink: 0;
+  transform: scale(var(--app-scale, 1));
+  transform-origin: top center;
+}
+
+body.ipad { --app-scale: 1.474; }
+
+.app-shell { height: 100%; display: flex; flex-direction: column; }
+
+.statusbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 56px;
+  color: #171208;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+
+body.ios .statusbar { height: 98px; padding-top: 20px; font-size: 30px; }
+body.ipad .statusbar { height: 96px; padding-top: 6px; font-size: 28px; }
+
+.statusbar .sb-right { display: flex; align-items: center; gap: 12px; }
+.statusbar svg { fill: #171208; }
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  border-bottom: 1px solid rgba(74, 58, 30, 0.08);
+  flex-shrink: 0;
+}
+
+body.ios .navbar { height: 108px; }
+body.ipad .navbar { height: 104px; }
+
+.navbar .nav-title { font-weight: 600; font-size: 40px; color: #171208; letter-spacing: 0.01em; }
+
+.navbar .nav-actions {
+  position: absolute;
+  right: 40px;
+  display: flex;
+  align-items: center;
+  gap: 34px;
+  color: var(--amber-deep);
+}
+
+.navbar .nav-actions svg { width: 48px; height: 48px; fill: none; stroke: var(--amber-deep); stroke-width: 2; }
+
+.app-scroll {
+  flex: 1;
+  padding: 30px 42px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  overflow: hidden;
+}
+
+body.ios .app-scroll .bpm { font-size: 196px; }
+body.ios .app-scroll .marking { margin-top: 14px; font-size: 33px; }
+body.ios .app-scroll .measure { margin-top: 6px; font-size: 29px; }
+body.ios .app-scroll .pendulum { height: 360px; }
+body.ios .app-scroll .dots { gap: 26px; }
+body.ios .app-scroll .dot { width: 30px; height: 30px; }
+body.ios .app-scroll .dot.first { width: 42px; height: 42px; }
+body.ios .app-scroll .play { height: 106px; font-size: 38px; border-radius: 22px; }
+body.ios .app-scroll .dots-note { font-size: 28px; padding: 10px 24px; }
+
+body.ios .app-scroll .panel { border-left: none; width: auto; padding-left: 0; }
+body.ios .app-scroll .sec { padding: 20px 0; }
+body.ios .app-scroll .sec-head h3 { font-size: 36px; }
+body.ios .app-scroll .sec-head .summary { font-size: 28px; }
+body.ios .app-scroll .badge { padding: 6px 16px; font-size: 26px; border-radius: 10px; }
+body.ios .app-scroll .sec.focus { border-radius: 18px; }
+body.ios .app-scroll .slider-row { gap: 16px; margin-top: 18px; }
+body.ios .app-scroll .iconbtn { width: 76px; height: 76px; font-size: 40px; border-radius: 16px; }
+body.ios .app-scroll .slider { height: 56px; }
+body.ios .app-scroll .slider::before,
+body.ios .app-scroll .slider .fill { height: 14px; border-radius: 7px; }
+body.ios .app-scroll .slider .thumb { width: 46px; height: 46px; }
+body.ios .app-scroll .tap { width: 112px; height: 76px; font-size: 34px; border-radius: 16px; }
+body.ios .app-scroll .menu-picker { margin-top: 16px; height: 76px; padding: 0 26px; font-size: 34px; border-radius: 16px; }
+body.ios .app-scroll .segmented { margin-top: 16px; padding: 5px; border-radius: 16px; }
+body.ios .app-scroll .segmented span { padding: 15px 0; font-size: 30px; border-radius: 12px; }
+body.ios .app-scroll .volume-row { gap: 18px; margin-top: 16px; }
+body.ios .app-scroll .volume-row svg { width: 38px; height: 38px; }
+body.ios .app-scroll .toggle-row { margin-top: 18px; font-size: 31px; }
+body.ios .app-scroll .switch { width: 82px; height: 48px; border-radius: 24px; }
+body.ios .app-scroll .switch::after { width: 38px; height: 38px; }
+body.ios .app-scroll .switch.on::after { left: 40px; }
+body.ios .app-scroll .field-label { margin-top: 16px; font-size: 28px; }
+body.ios .app-scroll .mini-row { margin-top: 18px; font-size: 30px; }
+body.ios .app-scroll .stepper { height: 58px; border-radius: 12px; }
+body.ios .app-scroll .stepper .st-btn { width: 54px; font-size: 28px; }
+body.ios .app-scroll .stepper .st-val { width: 80px; font-size: 30px; }
+body.ios .app-scroll .hint { margin-top: 14px; font-size: 26px; }
+body.ios .app-scroll .sec-head .link { font-size: 30px; }
+body.ios .app-scroll .preset { margin-top: 16px; padding: 18px 24px; border-radius: 16px; }
+body.ios .app-scroll .preset b { font-size: 32px; }
+body.ios .app-scroll .preset span { font-size: 26px; margin-top: 3px; }
+body.ios .app-scroll .preset svg { width: 30px; height: 30px; }
+body.ios .app-scroll .empty-presets { margin-top: 16px; font-size: 28px; }
+
+.home-indicator {
+  position: absolute;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 999px;
+  background: rgba(20, 16, 10, 0.42);
+  z-index: 7;
+}
+
+body.ios .home-indicator { width: 300px; height: 12px; }
+body.ipad .home-indicator { width: 320px; height: 12px; }
+
+
+/* ===== iPad tuning ===== */
+body.ipad .app-scroll { gap: 20px; padding: 26px 42px 0; }
+body.ipad .app-scroll .bpm { font-size: 112px; }
+body.ipad .app-scroll .marking { font-size: 30px; margin-top: 12px; }
+body.ipad .app-scroll .measure { font-size: 26px; margin-top: 5px; }
+body.ipad .app-scroll .pendulum { height: 148px; }
+body.ipad .app-scroll .dots { gap: 22px; }
+body.ipad .app-scroll .dot { width: 26px; height: 26px; }
+body.ipad .app-scroll .dot.first { width: 36px; height: 36px; }
+body.ipad .app-scroll .play { height: 74px; font-size: 30px; border-radius: 18px; }
+body.ipad .app-scroll .dots-note { font-size: 25px; padding: 9px 22px; }
+body.ipad .app-scroll .sec { padding: 15px 0; }
+body.ipad .app-scroll .sec-head h3 { font-size: 31px; }
+body.ipad .app-scroll .sec-head .summary { font-size: 25px; }
+body.ipad .app-scroll .slider-row { gap: 15px; margin-top: 14px; }
+body.ipad .app-scroll .iconbtn { width: 68px; height: 68px; font-size: 36px; border-radius: 14px; }
+body.ipad .app-scroll .slider { height: 50px; }
+body.ipad .app-scroll .slider .thumb { width: 42px; height: 42px; }
+body.ipad .app-scroll .tap { width: 102px; height: 68px; font-size: 31px; border-radius: 14px; }
+body.ipad .app-scroll .menu-picker { margin-top: 14px; height: 68px; padding: 0 24px; font-size: 31px; border-radius: 14px; }
+body.ipad .app-scroll .segmented { margin-top: 14px; padding: 5px; border-radius: 14px; }
+body.ipad .app-scroll .segmented span { padding: 13px 0; font-size: 27px; border-radius: 10px; }
+body.ipad .app-scroll .toggle-row { margin-top: 15px; font-size: 28px; }
+body.ipad .app-scroll .switch { width: 74px; height: 44px; border-radius: 22px; }
+body.ipad .app-scroll .switch::after { width: 34px; height: 34px; }
+body.ipad .app-scroll .switch.on::after { left: 36px; }
+body.ipad .app-scroll .field-label { margin-top: 14px; font-size: 26px; }
+body.ipad .app-scroll .mini-row { margin-top: 15px; font-size: 27px; }
+body.ipad .app-scroll .stepper { height: 52px; }
+body.ipad .app-scroll .stepper .st-btn { width: 48px; font-size: 26px; }
+body.ipad .app-scroll .stepper .st-val { width: 74px; font-size: 27px; }
+body.ipad .app-scroll .hint { font-size: 24px; margin-top: 12px; }
+body.ipad .app-scroll .sec-head .link { font-size: 27px; }
+body.ipad .app-scroll .preset { margin-top: 14px; padding: 15px 22px; }
+body.ipad .app-scroll .preset b { font-size: 29px; }
+body.ipad .app-scroll .preset span { font-size: 24px; }
+body.ipad .app-scroll .badge { font-size: 24px; padding: 5px 14px; }
+body.ipad .copy h1 { font-size: 104px; }
+body.ipad.compact .app-scroll { gap: 14px; }
+body.ipad.compact .app-scroll .bpm { font-size: 84px; }
+body.ipad.compact .app-scroll .marking { font-size: 27px; margin-top: 8px; }
+body.ipad.compact .app-scroll .pendulum { height: 84px; }
+body.ipad.compact .app-scroll .sec { padding: 11px 0; }
+body.ipad.compact .app-scroll .mini-row { margin-top: 10px; }
+body.ipad.compact .app-scroll .dots { gap: 18px; }
+body.ipad.compact .app-scroll .dot { width: 22px; height: 22px; }
+body.ipad.compact .app-scroll .dot.first { width: 30px; height: 30px; }
+body.ipad.compact .app-scroll .play { height: 56px; font-size: 25px; border-radius: 14px; }
+body.ipad .copy .sub { font-size: 33px; }
+
+/* ===================== English copy ===================== */
+
+body.en .copy h1 { font-family: Georgia, "Times New Roman", serif; letter-spacing: 0.004em; }
+body.en .copy .sub { letter-spacing: 0.02em; }
+
+body.en.mac .sec-head h3 { font-size: 24px; }
+body.en.mac .badge { font-size: 19px; }
+body.en.mac .toggle-row { font-size: 21px; }
+body.en.mac .mini-row { font-size: 21px; }
+body.en.mac .field-label { font-size: 19px; }
+body.en.mac .hint { font-size: 18px; }

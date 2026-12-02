@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1320">
+<title>节拍匠 — 练习辅助（iPad）</title>
+<link rel="stylesheet" href="../../shared/poster.css">
+</head>
+<body class="ipad compact">
+<div class="bg"></div>
+<div class="rings"></div>
+<div class="rings b"></div>
+
+<div class="copy">
+  <div class="brand-row">
+    <img class="app-icon" src="../../assets/ticktone-icon.png" alt="">
+    <span class="app-name">节拍匠</span>
+    <span class="pill">练习辅助</span>
+  </div>
+  <div class="rule"></div>
+  <h1>预备拍与变速<br>把难点练熟</h1>
+  <div class="sub">开始前预备拍，变速训练<br>从慢到快循序渐进</div>
+</div>
+
+<div class="mobile-visual" id="app"></div>
+
+<script src="../../shared/window.js"></script>
+<script>
+renderTicktone({
+  bpm: 100, marking: 'Andante', measure: '第 3 小节 · 目标 132 BPM',
+  playing: true, litBeat: 0,
+  beats: 4, unit: 4, accents: ['accent', 'normal', 'normal', 'normal'],
+  subdivision: 0, soundSet: 0, volume: 80,
+  countIn: 1, training: true, target: 132, step: 5, per: 4, presets: [],
+  focus: 'practice', toast: null,
+  mobileHide: ['tempo', 'signature', 'subdivision', 'sound', 'options', 'presets']
+});
+</script>
+</body>
+</html>

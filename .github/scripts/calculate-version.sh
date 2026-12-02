@@ -1,12 +1,9 @@
-#!/usr/bin/env bash
+#!/bin/bash
 #
 # calculate-version.sh - Calculate the next semantic version
 #
-# Combines the version from project.yml (MARKETING_VERSION) and the latest
-# git v* tag, then applies the bump determined by bump-version.sh.
-#
-# If MARKETING_VERSION in project.yml is already ahead of the latest tag,
-# it is used as-is (respects manual version bumps in the repo).
+# This script calculates the next version number based on the
+# increment type determined by bump-version.sh
 #
 # Usage: ./calculate-version.sh
 # Output: <version> (e.g., 1.2.3)
@@ -14,54 +11,55 @@
 
 set -euo pipefail
 
+# Get the directory of the current script
 SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
 
-# Latest v* tag (version-sorted, not reachability-sorted)
-LAST_TAG=$(git tag -l "v*" | sort -V | tail -n 1 2>/dev/null || true)
-if [ -n "$LAST_TAG" ]; then
-  LAST_TAG="${LAST_TAG#v}"
-else
-  LAST_TAG="0.0.0"
-fi
+# Get the increment type (major, minor, or patch)
+INCREMENT_TYPE=$("${SCRIPT_DIR}/bump-version.sh")
 
-# Read MARKETING_VERSION from XcodeGen project.yml
-PROJECT_YML="project.yml"
-if [ ! -f "$PROJECT_YML" ]; then
-  echo "error: project.yml not found" >&2
+# Get the last tag starting with 'v'
+GIT_TAG=$(git describe --tags --match "v*" --abbrev=0 2>/dev/null || echo "v0.0.0")
+GIT_TAG="${GIT_TAG#v}"
+
+# Read MARKETING_VERSION from project.pbxproj
+PROJECT_FILE=$(find . -maxdepth 2 -name "*.xcodeproj" -print -quit)
+
+if [ -z "$PROJECT_FILE" ]; then
+  echo "Error: No .xcodeproj file found" >&2
   exit 1
 fi
 
-YML_VERSION=$(grep -m1 "MARKETING_VERSION:" "$PROJECT_YML" | sed 's/.*MARKETING_VERSION:[[:space:]]*//' | sed 's/^"//; s/"$//' | tr -d ' ' || echo "0.0.0")
+PROJECT_VERSION=$(grep -m1 'MARKETING_VERSION = ' "$PROJECT_FILE/project.pbxproj" | sed 's/.*MARKETING_VERSION = \([^;]*\).*/\1/' | xargs)
 
-# Prefer whichever is higher: tag or project.yml
-BASE_VERSION=$(printf '%s\n' "${LAST_TAG}" "${YML_VERSION}" | sort -V | tail -n 1)
+# Compare versions and use the larger one
+LAST_TAG=$(printf '%s\n%s\n' "$GIT_TAG" "$PROJECT_VERSION" | sort -V | tail -n1)
 
-echo "Git tag version: ${LAST_TAG}" >&2
-echo "project.yml version: ${YML_VERSION}" >&2
+# Parse the version components
+IFS='.' read -r MAJOR MINOR PATCH <<< "$LAST_TAG"
 
-# If project.yml is explicitly ahead, use it as-is (manual version bump wins)
-if [[ "${YML_VERSION}" != "${LAST_TAG}" && "${BASE_VERSION}" == "${YML_VERSION}" ]]; then
-  echo "Using repository version: ${YML_VERSION}" >&2
-  echo "${YML_VERSION}"
-  exit 0
-fi
-
-echo "Using base version: ${BASE_VERSION}" >&2
-
-# Get increment type from bump-version.sh
-INCREMENT_TYPE=$("${SCRIPT_DIR}/bump-version.sh")
-
-# Parse and bump
-IFS='.' read -r MAJOR MINOR PATCH <<< "$BASE_VERSION"
+# Handle case where version parsing failed or returned empty
 MAJOR=${MAJOR:-0}
 MINOR=${MINOR:-0}
 PATCH=${PATCH:-0}
 
+# Calculate new version based on increment type
 case $INCREMENT_TYPE in
-  major) NEW_VERSION="$((MAJOR + 1)).0.0" ;;
-  minor) NEW_VERSION="${MAJOR}.$((MINOR + 1)).0" ;;
-  patch) NEW_VERSION="${MAJOR}.${MINOR}.$((PATCH + 1))" ;;
-  *) echo "error: unknown increment type '$INCREMENT_TYPE'" >&2; exit 1 ;;
+  major)
+    NEW_MAJOR=$((MAJOR + 1))
+    NEW_VERSION="${NEW_MAJOR}.0.0"
+    ;;
+  minor)
+    NEW_MINOR=$((MINOR + 1))
+    NEW_VERSION="${MAJOR}.${NEW_MINOR}.0"
+    ;;
+  patch)
+    NEW_PATCH=$((PATCH + 1))
+    NEW_VERSION="${MAJOR}.${MINOR}.${NEW_PATCH}"
+    ;;
+  *)
+    echo "Error: Unknown increment type '$INCREMENT_TYPE'" >&2
+    exit 1
+    ;;
 esac
 
 echo "$NEW_VERSION"

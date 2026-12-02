@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1320">
+<title>节拍匠 — 拍号与细分（iPhone）</title>
+<link rel="stylesheet" href="../../shared/poster.css">
+</head>
+<body class="ios">
+<div class="bg"></div>
+<div class="rings"></div>
+<div class="rings b"></div>
+
+<div class="copy">
+  <div class="brand-row">
+    <img class="app-icon" src="../../assets/ticktone-icon.png" alt="">
+    <span class="app-name">节拍匠</span>
+    <span class="pill">拍号 · 细分</span>
+  </div>
+  <div class="rule"></div>
+  <h1>拍号与细分<br>想练什么就设什么</h1>
+  <div class="sub">2/4 到 12/8 常用拍号<br>二 / 三 / 四细分一应俱全</div>
+</div>
+
+<div class="mobile-visual" id="app"></div>
+
+<script src="../../shared/window.js"></script>
+<script>
+renderTicktone({
+  bpm: 96, marking: 'Andante', measure: '第 2 小节',
+  playing: true, litBeat: 0,
+  beats: 6, unit: 8, accents: ['accent', 'normal', 'normal', 'accent', 'normal', 'normal'],
+  subdivision: 2, soundSet: 0, volume: 80,
+  countIn: 0, training: false, presets: [],
+  focus: 'signature', toast: null,
+  mobileHide: ['practice', 'presets']
+});
+</script>
+</body>
+</html>
