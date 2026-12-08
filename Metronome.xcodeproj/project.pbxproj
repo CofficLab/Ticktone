@@ -562,7 +562,7 @@
 			repositoryURL = "https://github.com/lumi-softworks/LumiUI.git";
 			requirement = {
 				kind = exactVersion;
-				version = 1.19.4;
+				version = 1.23.0;
 			};
 		};
 		44BBC0F7CA411B3B40759DB2 /* XCRemoteSwiftPackageReference "LumiLocalization" */ = {
@@ -570,7 +570,7 @@
 			repositoryURL = "https://github.com/lumi-softworks/LumiLocalization.git";
 			requirement = {
 				kind = exactVersion;
-				version = 1.0.4;
+				version = 1.0.5;
 			};
 		};
 		4CD28730F520D6B69B995DD0 /* XCRemoteSwiftPackageReference "LumiPluginToast" */ = {
@@ -610,7 +610,7 @@
 			repositoryURL = "https://github.com/lumi-softworks/LumiPluginAbout.git";
 			requirement = {
 				kind = exactVersion;
-				version = 3.1.2;
+				version = 3.1.3;
 			};
 		};
 		88ACF45D9AB3D2B1F1F46B70 /* XCRemoteSwiftPackageReference "LumiProviders" */ = {
@@ -626,7 +626,7 @@
 			repositoryURL = "https://github.com/lumi-softworks/LumiFactory.git";
 			requirement = {
 				kind = exactVersion;
-				version = 1.7.10;
+				version = 1.7.13;
 			};
 		};
 		C048A36AEE3422F5249370B8 /* XCRemoteSwiftPackageReference "LumiPluginRootView" */ = {
