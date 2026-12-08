@@ -54,12 +54,14 @@ public struct TickInfo: Sendable, Equatable {
 /// 采样级精准节拍器音频引擎。
 ///
 /// 时序策略（这也是所有专业节拍器的共同做法）：
-/// - 声音通过 `AVAudioPlayerNode.scheduleBuffer` 按**采样时间**提前调度，
+/// - 声音通过 `AVAudioPlayerNode.scheduleBuffer` 提前调度，
 ///   调度本身发生在后台串行队列，与主线程解耦。
 /// - tick 时刻用 Double 采样数累加，调度时取整但**不累加舍入误差**，
 ///   长时运行不漂移。
-/// - UI 同步通过 `playerTime(forNodeTime:)` → host time → uptime 换算，
-///   在调度时一并算好回传到主线程。
+/// - 调度时间一律换算成 **host time** 再交给 player node：
+///   `scheduleBuffer(at:)` 认的是 player 自己的时间线（或绝对 host time），
+///   直接传 `lastRenderTime.sampleTime` 在重启后会整体落到未来，听不到声音。
+/// - UI 同步用同一份 host time 换算成 uptime，在调度时一并算好回传到主线程。
 ///
 /// 绝不能用 `Timer` 直接触发声音 —— 主线程抖动会造成可闻的节奏不准。
 ///
@@ -90,6 +92,9 @@ public final class MetronomeEngine: @unchecked Sendable {
     private var lastScheduledSample: Double = 0
     private var tickOrdinal: Int = 0
     private var running = false
+    /// 启动后还没拿到渲染时钟：第一拍要等拿到 anchor 再定位，
+    /// 否则会用 0 当起点，把一串 tick 排到过去。
+    private var awaitingStartAnchor = false
 
     // MARK: - 小节 / 预备拍 / 变速训练状态（仅在 queue 上读写）
 
@@ -121,7 +126,9 @@ public final class MetronomeEngine: @unchecked Sendable {
 
     public init() {
         engine.attach(player)
-        engine.connect(player, to: engine.mainMixerNode, format: nil)
+        // 连接格式要等音频会话激活后才知道，所以留到 start() 里连：
+        // 用 nil 连接会让 player node 固定跑在 44100 Hz，而 buffer 按会话
+        // 采样率（iOS 上是 48000 Hz）渲染，两种网格混用会让速度慢 8.8%。
     }
 
     deinit {
@@ -170,6 +177,7 @@ public final class MetronomeEngine: @unchecked Sendable {
                 try self.configureAudioSessionIfNeeded()
                 let format = self.engine.outputNode.outputFormat(forBus: 0)
                 self.sampleRate = format.sampleRate
+                self.engine.connect(self.player, to: self.engine.mainMixerNode, format: format)
                 self.buffers = ClickSynthesizer.makeBuffers(
                     sampleRate: self.sampleRate,
                     channelCount: format.channelCount
@@ -188,10 +196,8 @@ public final class MetronomeEngine: @unchecked Sendable {
                 self.currentBPM = MetronomeTempo.clamp(settings.bpm)
                 self.pendingStopSample = nil
 
-                let now = self.nowSampleTime() ?? 0
-                // 留一点启动余量，避免第一拍落在过去。
-                self.nextTickSample = now + 0.1 * self.sampleRate
-                self.lastScheduledSample = now
+                // 第一拍的位置等 pump 拿到渲染时钟再定（留 0.1s 启动余量）。
+                self.awaitingStartAnchor = true
                 self.running = true
                 self.startPump()
             } catch {
@@ -221,7 +227,15 @@ public final class MetronomeEngine: @unchecked Sendable {
     }
 
     private func pump() {
-        guard running, let now = nowSampleTime() else { return }
+        guard running, let anchor = renderAnchor() else { return }
+        let now = Double(anchor.sampleTime)
+
+        if awaitingStartAnchor {
+            awaitingStartAnchor = false
+            // 留一点启动余量，避免第一拍落在过去。
+            nextTickSample = now + 0.1 * sampleRate
+            lastScheduledSample = now
+        }
 
         // 训练到位后不再排新 tick，等已排出的最后一下播完再收尾。
         if let stopSample = pendingStopSample {
@@ -234,7 +248,7 @@ public final class MetronomeEngine: @unchecked Sendable {
         let horizon = now + Self.lookahead * sampleRate
         while nextTickSample < horizon {
             lastScheduledSample = nextTickSample
-            let tick = scheduleTick(at: nextTickSample)
+            let tick = scheduleTick(at: nextTickSample, anchor: anchor)
             tickOrdinal += 1
             let shouldStop = advanceTick()
             let interval = intervalSamples()
@@ -242,7 +256,7 @@ public final class MetronomeEngine: @unchecked Sendable {
             // 小节最后一拍之后要跨到下一小节，换速时取下一小节的目标速度，
             // 这样带细分时也不会在换速点抽搐。
             let beatInterval: TimeInterval = {
-                guard let tick, !tick.isSubdivision else { return 0 }
+                guard !tick.isSubdivision else { return 0 }
                 let nextBPM: Double
                 if tick.isCountIn {
                     nextBPM = tick.bpm
@@ -263,8 +277,8 @@ public final class MetronomeEngine: @unchecked Sendable {
         }
     }
 
-    /// 排出一个 tick 的声音与时间信息；返回 nil 表示引擎还没拿到可用的播放时间。
-    private func scheduleTick(at sample: Double) -> TickInfo? {
+    /// 排出一个 tick 的声音与时间信息。
+    private func scheduleTick(at sample: Double, anchor: AVAudioTime) -> TickInfo {
         let beat: Int
         let isSubdivision: Bool
         let accent: BeatAccent
@@ -290,20 +304,18 @@ public final class MetronomeEngine: @unchecked Sendable {
             beatOrdinal = countInBeats + measure * settings.beatsPerMeasure + beat
         }
 
-        let scheduleTime = AVAudioTime(sampleTime: AVAudioFramePosition(sample.rounded()), atRate: sampleRate)
+        // 采样位置 → 绝对 host time：只依赖「距 anchor 多少秒」，
+        // 不受 player 时间线在 stop()/play() 之间重置的影响。
+        let hostTime = anchor.hostTime + AVAudioTime.hostTime(forSeconds: (sample - Double(anchor.sampleTime)) / sampleRate)
         if settings.soundEnabled && (accent != .muted || isSubdivision) {
             let kind: ClickKind = isSubdivision ? .subdivision : (accent == .accent ? .accent : .normal)
             if let buffer = buffers[settings.soundSet]?[kind] {
-                player.scheduleBuffer(buffer, at: scheduleTime, options: [], completionHandler: nil)
+                player.scheduleBuffer(buffer, at: AVAudioTime(hostTime: hostTime), options: [], completionHandler: nil)
             }
         }
 
-        guard let playerTime = player.playerTime(forNodeTime: scheduleTime),
-              playerTime.isHostTimeValid else { return nil }
         // hostTime 与 ProcessInfo.systemUptime 是同一时间基准，直接换算即可。
-        // 不能把 sampleTime 当作「距开机秒数」再转 hostTime —— 那是距 player
-        // 启动的秒数，会得到接近 0 的时刻，UI 相位将永远被钳在端点。
-        let uptime = Self.uptimeSeconds(forHostTime: playerTime.hostTime)
+        let uptime = Self.uptimeSeconds(forHostTime: hostTime)
         return TickInfo(
             beat: beat,
             isSubdivision: isSubdivision,
@@ -318,8 +330,8 @@ public final class MetronomeEngine: @unchecked Sendable {
     }
 
     /// 回主线程派发 tick，并补上「到下一拍的时长」。
-    private func emit(_ tick: TickInfo?, beatInterval: TimeInterval) {
-        guard var tick else { return }
+    private func emit(_ tick: TickInfo, beatInterval: TimeInterval) {
+        var tick = tick
         tick.beatInterval = beatInterval
         DispatchQueue.main.async { [weak self] in
             self?.onTickScheduled?(tick)
@@ -390,8 +402,13 @@ public final class MetronomeEngine: @unchecked Sendable {
     }
 
     private func nowSampleTime() -> Double? {
-        guard let time = player.lastRenderTime, time.isSampleTimeValid else { return nil }
-        return Double(time.sampleTime)
+        renderAnchor().map { Double($0.sampleTime) }
+    }
+
+    /// player node 的渲染时钟：调度与「现在」都从它换算，保证同一时间基准。
+    private func renderAnchor() -> AVAudioTime? {
+        guard let time = player.lastRenderTime, time.isSampleTimeValid, time.isHostTimeValid else { return nil }
+        return time
     }
 
     /// mach host time → 系统 uptime 秒。
