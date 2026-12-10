@@ -1,130 +1,238 @@
 {
-  "sourceLanguage" : "zh-Hans",
-  "strings" : {
-    "Metronome" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ticktone"
+  "sourceLanguage": "zh-Hans",
+  "strings": {
+    "Metronome": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ticktone"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ticktone"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ticktone"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ticktone"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ticktone"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ticktone"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ticktone"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ticktone"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ticktone"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ticktone"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ticktone"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ticktone"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ticktone"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ticktone"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ticktone"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ticktone"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ticktone"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ticktone"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ticktone"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ticktone"
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }
