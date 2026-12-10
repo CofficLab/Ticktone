@@ -127,25 +127,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir ajustes"
+            "value": "Obre la configuració"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz Ustawienia"
+            "value": "Otevřít nastavení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Settings"
+            "value": "Åbn indstillinger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Settings"
+            "value": "Άνοιγμα ρυθμίσεων"
           }
         },
         "es-419": {
@@ -157,7 +157,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Settings"
+            "value": "Avaa asetukset"
           }
         },
         "fr-CA": {
@@ -169,67 +169,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Settings"
+            "value": "פתח הגדרות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Settings"
+            "value": "सेटिंग्स खोलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Settings"
+            "value": "Otvori postavke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Settings"
+            "value": "Beállítások megnyitása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buka Pengaturan"
+            "value": "Buka Tetapan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Settings"
+            "value": "Åpne innstillinger"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra Configurações"
+            "value": "Abrir definições"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apri Impostazioni"
+            "value": "Deschide setările"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz Ustawienia"
+            "value": "Otvoriť nastavenia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Settings"
+            "value": "Öppna inställningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открыть настройки"
+            "value": "Відкрити налаштування"
           }
         }
       }

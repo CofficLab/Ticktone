@@ -127,13 +127,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "App"
+            "value": "Aplicació"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplikacja"
+            "value": "Aplikace"
           }
         },
         "da": {
@@ -145,19 +145,19 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "App"
+            "value": "Εφαρμογή"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "App"
+            "value": "Aplicación"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "App"
+            "value": "Sovellus"
           }
         },
         "fr-CA": {
@@ -169,31 +169,31 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "App"
+            "value": "אפליקציה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "App"
+            "value": "ऐप"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "App"
+            "value": "Aplikacija"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "App"
+            "value": "Alkalmazás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplikasi"
+            "value": "Apl"
           }
         },
         "nb": {
@@ -205,19 +205,19 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplicativo"
+            "value": "Aplicação"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "App"
+            "value": "Aplicație"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplikacja"
+            "value": "Aplikácia"
           }
         },
         "sv": {
@@ -229,7 +229,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Приложение"
+            "value": "Застосунок"
           }
         }
       }
@@ -360,13 +360,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compilación"
+            "value": "Compilació"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buduj"
+            "value": "Sestavení"
           }
         },
         "da": {
@@ -378,7 +378,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Build"
+            "value": "Έκδοση"
           }
         },
         "es-419": {
@@ -390,31 +390,31 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Build"
+            "value": "Koontiversio"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Build"
+            "value": "Version"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Build"
+            "value": "בנייה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Build"
+            "value": "बिल्ड"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Build"
+            "value": "Međuverzija"
           }
         },
         "hu": {
@@ -426,43 +426,43 @@
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Membangun"
+            "value": "Binaan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Build"
+            "value": "Bygg"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Construir"
+            "value": "Compilação"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Costruisci"
+            "value": "Build"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buduj"
+            "value": "Zostavenie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Build"
+            "value": "Bygge"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Построить"
+            "value": "Збірка"
           }
         }
       }
@@ -593,25 +593,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buscar actualizaciones"
+            "value": "Comprova si hi ha actualitzacions"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sprawdź aktualizacje"
+            "value": "Zkontrolovat aktualizace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for Updates"
+            "value": "Søg efter opdateringer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for Updates"
+            "value": "Έλεγχος ενημερώσεων"
           }
         },
         "es-419": {
@@ -623,7 +623,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for Updates"
+            "value": "Tarkista päivitykset"
           }
         },
         "fr-CA": {
@@ -635,67 +635,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for Updates"
+            "value": "בדוק עדכונים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for Updates"
+            "value": "अपडेट जाँचें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for Updates"
+            "value": "Provjeri ažuriranja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for Updates"
+            "value": "Frissítések keresése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Periksa Pembaruan"
+            "value": "Semak Kemas Kini"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for Updates"
+            "value": "Se etter oppdateringer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Verifique se há atualizações"
+            "value": "Verificar atualizações"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Controlla gli aggiornamenti"
+            "value": "Verifică actualizări"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sprawdź aktualizacje"
+            "value": "Skontrolovať aktualizácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for Updates"
+            "value": "Sök efter uppdateringar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Проверьте наличие обновлений"
+            "value": "Перевірити оновлення"
           }
         }
       }
@@ -825,109 +825,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comprobar…"
+            "value": "Comprova..."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sprawdź..."
+            "value": "Zkontrolovat..."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check..."
+            "value": "Søg..."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check..."
+            "value": "Έλεγχος..."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comprobar…"
+            "value": "Buscar..."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check..."
+            "value": "Tarkista..."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vérifier…"
+            "value": "Rechercher..."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check..."
+            "value": "בדוק..."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check..."
+            "value": "जाँचें..."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check..."
+            "value": "Provjeri..."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check..."
+            "value": "Keresés..."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Periksa..."
+            "value": "Semak..."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check..."
+            "value": "Sjekk..."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Verifique..."
+            "value": "Verificar..."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Controlla..."
+            "value": "Verifică..."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sprawdź..."
+            "value": "Skontrolovať..."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check..."
+            "value": "Sök..."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Проверьте..."
+            "value": "Перевірити..."
           }
         }
       }
@@ -1058,25 +1058,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nombre"
+            "value": "Nom"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Imię"
+            "value": "Název"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Name"
+            "value": "Navn"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Name"
+            "value": "Όνομα"
           }
         },
         "es-419": {
@@ -1088,7 +1088,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Name"
+            "value": "Nimi"
           }
         },
         "fr-CA": {
@@ -1100,25 +1100,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Name"
+            "value": "שם"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Name"
+            "value": "नाम"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Name"
+            "value": "Naziv"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Name"
+            "value": "Név"
           }
         },
         "ms": {
@@ -1130,7 +1130,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Name"
+            "value": "Navn"
           }
         },
         "pt-PT": {
@@ -1142,25 +1142,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nome"
+            "value": "Nume"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Imię"
+            "value": "Názov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Name"
+            "value": "Namn"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Имя"
+            "value": "Назва"
           }
         }
       }
@@ -1291,13 +1291,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Versión"
+            "value": "Versió"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wersja"
+            "value": "Verze"
           }
         },
         "da": {
@@ -1309,7 +1309,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Version"
+            "value": "Έκδοση"
           }
         },
         "es-419": {
@@ -1321,7 +1321,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Version"
+            "value": "Versio"
           }
         },
         "fr-CA": {
@@ -1333,25 +1333,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Version"
+            "value": "גרסה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Version"
+            "value": "संस्करण"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Version"
+            "value": "Verzija"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Version"
+            "value": "Verzió"
           }
         },
         "ms": {
@@ -1363,7 +1363,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Version"
+            "value": "Versjon"
           }
         },
         "pt-PT": {
@@ -1375,13 +1375,13 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Versione"
+            "value": "Versiune"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wersja"
+            "value": "Verzia"
           }
         },
         "sv": {
@@ -1393,7 +1393,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Версия"
+            "value": "Версія"
           }
         }
       }
@@ -1524,25 +1524,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Actualizaciones"
+            "value": "Actualitzacions"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktualizacje"
+            "value": "Aktualizace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Updates"
+            "value": "Opdateringer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Updates"
+            "value": "Ενημερώσεις"
           }
         },
         "es-419": {
@@ -1554,7 +1554,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Updates"
+            "value": "Päivitykset"
           }
         },
         "fr-CA": {
@@ -1566,37 +1566,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Updates"
+            "value": "עדכונים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Updates"
+            "value": "अपडेट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Updates"
+            "value": "Ažuriranja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Updates"
+            "value": "Frissítések"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pembaruan"
+            "value": "Kemas Kini"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Updates"
+            "value": "Oppdateringer"
           }
         },
         "pt-PT": {
@@ -1608,25 +1608,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiornamenti"
+            "value": "Actualizări"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktualizacje"
+            "value": "Aktualizácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Updates"
+            "value": "Uppdateringar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обновления"
+            "value": "Оновлення"
           }
         }
       }
@@ -1757,109 +1757,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajustes…"
+            "value": "Configuració..."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustawienia..."
+            "value": "Nastavení..."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings..."
+            "value": "Indstillinger..."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings..."
+            "value": "Ρυθμίσεις..."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajustes…"
+            "value": "Ajustes..."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings..."
+            "value": "Asetukset..."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Réglages…"
+            "value": "Réglages..."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings..."
+            "value": "הגדרות..."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings..."
+            "value": "सेटिंग्स..."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings..."
+            "value": "Postavke..."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings..."
+            "value": "Beállítások..."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pengaturan..."
+            "value": "Tetapan..."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings..."
+            "value": "Innstillinger..."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configurações..."
+            "value": "Definições..."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impostazioni..."
+            "value": "Setări..."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustawienia..."
+            "value": "Nastavenia..."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings..."
+            "value": "Inställningar..."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Настройки..."
+            "value": "Налаштування..."
           }
         }
       }
@@ -1990,25 +1990,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aún no hay manual de usuario."
+            "value": "Encara no hi ha manual d'usuari."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie ma jeszcze instrukcji obsługi."
+            "value": "Zatím žádná uživatelská příručka."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No user manual yet."
+            "value": "Endnu ingen brugervejledning."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No user manual yet."
+            "value": "Δεν υπάρχει ακόμη εγχειρίδιο χρήστη."
           }
         },
         "es-419": {
@@ -2020,79 +2020,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No user manual yet."
+            "value": "Käyttöohjetta ei vielä ole."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pas encore de manuel d’utilisation."
+            "value": "Aucun manuel d'utilisation pour l'instant."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No user manual yet."
+            "value": "אין עדיין מדריך משתמש."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No user manual yet."
+            "value": "अभी कोई उपयोगकर्ता पुस्तिका नहीं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No user manual yet."
+            "value": "Još nema korisničkog priručnika."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No user manual yet."
+            "value": "Még nincs felhasználói kézikönyv."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Belum ada panduan pengguna."
+            "value": "Belum ada manual pengguna."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No user manual yet."
+            "value": "Ingen brukermanual ennå."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ainda não há manual do usuário."
+            "value": "Ainda não há manual do utilizador."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun manuale utente ancora."
+            "value": "Încă nu există un manual de utilizare."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie ma jeszcze instrukcji obsługi."
+            "value": "Zatiaľ žiadna používateľská príručka."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No user manual yet."
+            "value": "Ingen användarhandbok ännu."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Руководства пользователя пока нет."
+            "value": "Посібника користувача ще немає."
           }
         }
       }
@@ -2223,25 +2223,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual de usuario"
+            "value": "Manual d'usuari"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instrukcja obsługi"
+            "value": "Uživatelská příručka"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Brugervejledning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Εγχειρίδιο χρήστη"
           }
         },
         "es-419": {
@@ -2253,79 +2253,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Käyttöohje"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manuel d’utilisation"
+            "value": "Manuel d'utilisation"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "מדריך משתמש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "उपयोगकर्ता पुस्तिका"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Korisnički priručnik"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Felhasználói kézikönyv"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panduan Pengguna"
+            "value": "Manual Pengguna"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Brukermanual"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual do usuário"
+            "value": "Manual do utilizador"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manuale dell'utente"
+            "value": "Manual de utilizare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instrukcja obsługi"
+            "value": "Používateľská príručka"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Användarhandbok"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Руководство пользователя"
+            "value": "Посібник користувача"
           }
         }
       }
@@ -2462,19 +2462,19 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Generał"
+            "value": "Obecné"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "General"
+            "value": "Generelt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "General"
+            "value": "Γενικά"
           }
         },
         "es-419": {
@@ -2486,7 +2486,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "General"
+            "value": "Yleiset"
           }
         },
         "fr-CA": {
@@ -2498,25 +2498,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "General"
+            "value": "כללי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "General"
+            "value": "सामान्य"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "General"
+            "value": "Općenito"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "General"
+            "value": "Általános"
           }
         },
         "ms": {
@@ -2528,7 +2528,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "General"
+            "value": "Generelt"
           }
         },
         "pt-PT": {
@@ -2540,25 +2540,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Generale"
+            "value": "General"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Generał"
+            "value": "Všeobecné"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "General"
+            "value": "Allmänt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Общий"
+            "value": "Загальні"
           }
         }
       }
@@ -2689,19 +2689,19 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bundle ID"
+            "value": "Identificador del paquet"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Identyfikator pakietu"
+            "value": "ID sady"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bundle ID"
+            "value": "Bundle-ID"
           }
         },
         "el": {
@@ -2713,37 +2713,37 @@
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bundle ID"
+            "value": "ID del paquete"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bundle ID"
+            "value": "Bundle-tunnus"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bundle ID"
+            "value": "ID du bundle"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bundle ID"
+            "value": "מזהה חבילה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bundle ID"
+            "value": "बंडल ID"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bundle ID"
+            "value": "ID paketa"
           }
         },
         "hu": {
@@ -2755,13 +2755,13 @@
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "ID bundel"
+            "value": "ID Himpunan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bundle ID"
+            "value": "Bundle-ID"
           }
         },
         "pt-PT": {
@@ -2773,25 +2773,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "ID del pacchetto"
+            "value": "ID pachet"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Identyfikator pakietu"
+            "value": "ID balíka"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bundle ID"
+            "value": "Paket-ID"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Идентификатор пакета"
+            "value": "Ідентифікатор пакета"
           }
         }
       }
@@ -2922,25 +2922,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin definir"
+            "value": "No definit"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nieustawione"
+            "value": "Nenastaveno"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not Set"
+            "value": "Ikke angivet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not Set"
+            "value": "Δεν έχει οριστεί"
           }
         },
         "es-419": {
@@ -2952,7 +2952,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not Set"
+            "value": "Ei asetettu"
           }
         },
         "fr-CA": {
@@ -2964,25 +2964,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not Set"
+            "value": "לא מוגדר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not Set"
+            "value": "सेट नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not Set"
+            "value": "Nije postavljeno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not Set"
+            "value": "Nincs beállítva"
           }
         },
         "ms": {
@@ -2994,7 +2994,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not Set"
+            "value": "Ikke angitt"
           }
         },
         "pt-PT": {
@@ -3006,25 +3006,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Non impostato"
+            "value": "Nesetat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nieustawione"
+            "value": "Nenastavené"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not Set"
+            "value": "Ej inställt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не установлено"
+            "value": "Не задано"
           }
         }
       }
@@ -3155,25 +3155,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Documentación"
+            "value": "Documentació"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dokumentacja"
+            "value": "Dokumentace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Documentation"
+            "value": "Dokumentation"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Documentation"
+            "value": "Τεκμηρίωση"
           }
         },
         "es-419": {
@@ -3185,7 +3185,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Documentation"
+            "value": "Dokumentaatio"
           }
         },
         "fr-CA": {
@@ -3197,25 +3197,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Documentation"
+            "value": "תיעוד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Documentation"
+            "value": "दस्तावेज़"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Documentation"
+            "value": "Dokumentacija"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Documentation"
+            "value": "Dokumentáció"
           }
         },
         "ms": {
@@ -3227,7 +3227,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Documentation"
+            "value": "Dokumentasjon"
           }
         },
         "pt-PT": {
@@ -3239,25 +3239,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Documentazione"
+            "value": "Documentație"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dokumentacja"
+            "value": "Dokumentácia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Documentation"
+            "value": "Dokumentation"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Документация"
+            "value": "Документація"
           }
         }
       }
@@ -3388,37 +3388,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Explora las guías de esta app."
+            "value": "Consulta les guies que ofereix aquesta aplicació."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeglądaj przewodniki dostarczane przez tę aplikację."
+            "value": "Procházejte průvodce poskytované touto aplikací."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse the guides provided by this app."
+            "value": "Gennemse vejledningerne fra denne app."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse the guides provided by this app."
+            "value": "Περιηγηθείτε στους οδηγούς που παρέχει αυτή η εφαρμογή."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Explora las guías de esta app."
+            "value": "Consulta las guías que ofrece esta aplicación."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse the guides provided by this app."
+            "value": "Selaa tämän sovelluksen tarjoamia oppaita."
           }
         },
         "fr-CA": {
@@ -3430,67 +3430,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse the guides provided by this app."
+            "value": "עיין במדריכים שמספקת אפליקציה זו."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse the guides provided by this app."
+            "value": "इस ऐप द्वारा दी गई मार्गदर्शिकाएँ देखें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse the guides provided by this app."
+            "value": "Pregledaj vodiče koje pruža ova aplikacija."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse the guides provided by this app."
+            "value": "Böngészd az alkalmazás által kínált útmutatókat."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jelajahi panduan yang disediakan oleh aplikasi ini."
+            "value": "Layari panduan yang disediakan oleh apl ini."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse the guides provided by this app."
+            "value": "Bla gjennom veiledningene denne appen tilbyr."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navegue pelos guias fornecidos por este aplicativo."
+            "value": "Consulte os guias fornecidos por esta aplicação."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sfoglia le guide fornite da questa app."
+            "value": "Răsfoiește ghidurile oferite de această aplicație."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeglądaj przewodniki dostarczane przez tę aplikację."
+            "value": "Prechádzajte príručky poskytované touto aplikáciou."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse the guides provided by this app."
+            "value": "Bläddra bland guiderna som appen tillhandahåller."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Просмотрите руководства, предоставляемые этим приложением."
+            "value": "Перегляньте посібники, які надає цей застосунок."
           }
         }
       }
@@ -3621,25 +3621,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir"
+            "value": "Obre"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz"
+            "value": "Otevřít"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open"
+            "value": "Åbn"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open"
+            "value": "Άνοιγμα"
           }
         },
         "es-419": {
@@ -3651,7 +3651,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open"
+            "value": "Avaa"
           }
         },
         "fr-CA": {
@@ -3663,25 +3663,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open"
+            "value": "פתח"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open"
+            "value": "खोलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open"
+            "value": "Otvori"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open"
+            "value": "Megnyitás"
           }
         },
         "ms": {
@@ -3693,7 +3693,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open"
+            "value": "Åpne"
           }
         },
         "pt-PT": {
@@ -3705,25 +3705,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aperto"
+            "value": "Deschide"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz"
+            "value": "Otvoriť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open"
+            "value": "Öppna"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открыть"
+            "value": "Відкрити"
           }
         }
       }
@@ -3854,25 +3854,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Introducción"
+            "value": "Introducció"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wdrożenie"
+            "value": "Úvod"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Onboarding"
+            "value": "Introduktion"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Onboarding"
+            "value": "Εισαγωγή"
           }
         },
         "es-419": {
@@ -3884,79 +3884,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Onboarding"
+            "value": "Perehdytys"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Présentation"
+            "value": "Introduction"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Onboarding"
+            "value": "היכרות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Onboarding"
+            "value": "परिचय"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Onboarding"
+            "value": "Uvod"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Onboarding"
+            "value": "Bevezető"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Orientasi"
+            "value": "Pengenalan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Onboarding"
+            "value": "Introduksjon"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Integração"
+            "value": "Introdução"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Onboarding"
+            "value": "Introducere"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wdrożenie"
+            "value": "Úvod"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Onboarding"
+            "value": "Introduktion"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Регистрация"
+            "value": "Знайомство"
           }
         }
       }
@@ -4087,109 +4087,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repetir introducción"
+            "value": "Torna a veure la introducció"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odtwórz ponownie wprowadzenie"
+            "value": "Přehrát úvod znovu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Replay Onboarding"
+            "value": "Afspil introduktion igen"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Replay Onboarding"
+            "value": "Επανάληψη εισαγωγής"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repetir introducción"
+            "value": "Repetir la introducción"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Replay Onboarding"
+            "value": "Toista perehdytys"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Revoir la présentation"
+            "value": "Revoir l'introduction"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Replay Onboarding"
+            "value": "הפעל מחדש את ההיכרות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Replay Onboarding"
+            "value": "परिचय फिर से देखें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Replay Onboarding"
+            "value": "Ponovno prikaži uvod"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Replay Onboarding"
+            "value": "Bevezető újrajátszása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Putar Ulang Orientasi"
+            "value": "Main Semula Pengenalan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Replay Onboarding"
+            "value": "Spill av introduksjonen igjen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Integração de repetição"
+            "value": "Repetir a introdução"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Riproduci l'onboarding"
+            "value": "Reia introducerea"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odtwórz ponownie wprowadzenie"
+            "value": "Prehrať úvod znova"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Replay Onboarding"
+            "value": "Spela introduktionen igen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Воспроизведение"
+            "value": "Повторити знайомство"
           }
         }
       }
@@ -4320,13 +4320,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Soporte"
+            "value": "Assistència"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wsparcie"
+            "value": "Podpora"
           }
         },
         "da": {
@@ -4338,7 +4338,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Support"
+            "value": "Υποστήριξη"
           }
         },
         "es-419": {
@@ -4350,7 +4350,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Support"
+            "value": "Tuki"
           }
         },
         "fr-CA": {
@@ -4362,37 +4362,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Support"
+            "value": "תמיכה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Support"
+            "value": "सहायता"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Support"
+            "value": "Podrška"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Support"
+            "value": "Támogatás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dukungan"
+            "value": "Sokongan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Support"
+            "value": "Støtte"
           }
         },
         "pt-PT": {
@@ -4404,13 +4404,13 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Supporto"
+            "value": "Suport"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wsparcie"
+            "value": "Podpora"
           }
         },
         "sv": {
@@ -4422,7 +4422,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Поддержка"
+            "value": "Підтримка"
           }
         }
       }
@@ -4553,109 +4553,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Muestra de nuevo la introducción de primer uso de la app."
+            "value": "Torna a mostrar la introducció inicial de l'aplicació."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pokaż ponownie wprowadzenie do aplikacji po pierwszym uruchomieniu."
+            "value": "Znovu zobrazit úvodní představení aplikace."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show the app's first-run introduction again."
+            "value": "Vis appens introduktion ved første start igen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show the app's first-run introduction again."
+            "value": "Εμφάνιση ξανά της αρχικής παρουσίασης της εφαρμογής."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Muestra de nuevo la introducción de primer uso de la app."
+            "value": "Vuelve a mostrar la introducción inicial de la aplicación."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show the app's first-run introduction again."
+            "value": "Näytä sovelluksen ensikäynnin esittely uudelleen."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Réaffiche la présentation de première utilisation de l’app."
+            "value": "Afficher à nouveau la présentation de premier lancement de l'app."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show the app's first-run introduction again."
+            "value": "הצג שוב את היכרות האפליקציה בהפעלה הראשונה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show the app's first-run introduction again."
+            "value": "ऐप का पहली बार शुरू होने वाला परिचय फिर से दिखाएँ।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show the app's first-run introduction again."
+            "value": "Ponovno prikaži uvodni prikaz aplikacije pri prvom pokretanju."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show the app's first-run introduction again."
+            "value": "Mutasd újra az alkalmazás első indítási bemutatóját."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tampilkan lagi pengenalan aplikasi yang pertama kali dijalankan."
+            "value": "Tunjukkan semula pengenalan permulaan apl."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show the app's first-run introduction again."
+            "value": "Vis appens førstegangsintroduksjon på nytt."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostre novamente a introdução da primeira execução do aplicativo."
+            "value": "Mostrar novamente a introdução de primeira execução da aplicação."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostra di nuovo l'introduzione iniziale dell'app."
+            "value": "Afișează din nou introducerea la prima pornire a aplicației."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pokaż ponownie wprowadzenie do aplikacji po pierwszym uruchomieniu."
+            "value": "Znova zobraziť úvodné predstavenie aplikácie."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show the app's first-run introduction again."
+            "value": "Visa appens introduktion vid första starten igen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Снова покажите представление о первом запуске приложения."
+            "value": "Повторно показати початкове знайомство із застосунком."
           }
         }
       }
@@ -4786,13 +4786,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Iniciar"
+            "value": "Inicia"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zacznij"
+            "value": "Spustit"
           }
         },
         "da": {
@@ -4804,7 +4804,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start"
+            "value": "Έναρξη"
           }
         },
         "es-419": {
@@ -4816,43 +4816,43 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start"
+            "value": "Aloita"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commencer"
+            "value": "Démarrer"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start"
+            "value": "התחל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start"
+            "value": "शुरू करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start"
+            "value": "Pokreni"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start"
+            "value": "Indítás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mulai"
+            "value": "Mula"
           }
         },
         "nb": {
@@ -4864,31 +4864,31 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Começar"
+            "value": "Iniciar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inizia"
+            "value": "Pornește"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zacznij"
+            "value": "Spustiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start"
+            "value": "Starta"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Старт"
+            "value": "Почати"
           }
         }
       }
@@ -5019,25 +5019,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Privacidad"
+            "value": "Privadesa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prywatność"
+            "value": "Soukromí"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Privacy"
+            "value": "Privatliv"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Privacy"
+            "value": "Απόρρητο"
           }
         },
         "es-419": {
@@ -5049,7 +5049,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Privacy"
+            "value": "Tietosuoja"
           }
         },
         "fr-CA": {
@@ -5061,25 +5061,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Privacy"
+            "value": "פרטיות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Privacy"
+            "value": "गोपनीयता"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Privacy"
+            "value": "Privatnost"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Privacy"
+            "value": "Adatvédelem"
           }
         },
         "ms": {
@@ -5091,7 +5091,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Privacy"
+            "value": "Personvern"
           }
         },
         "pt-PT": {
@@ -5103,25 +5103,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Privacy"
+            "value": "Confidențialitate"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prywatność"
+            "value": "Súkromie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Privacy"
+            "value": "Integritet"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Конфиденциальность"
+            "value": "Конфіденційність"
           }
         }
       }
@@ -5252,67 +5252,67 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sobre nosotros"
+            "value": "Qui som"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "O nas"
+            "value": "O nás"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "About Us"
+            "value": "Om os"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "About Us"
+            "value": "Σχετικά με εμάς"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sobre nosotros"
+            "value": "Acerca de nosotros"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "About Us"
+            "value": "Tietoja meistä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "À propos"
+            "value": "À propos de nous"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "About Us"
+            "value": "אודותינו"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "About Us"
+            "value": "हमारे बारे में"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "About Us"
+            "value": "O nama"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "About Us"
+            "value": "Rólunk"
           }
         },
         "ms": {
@@ -5324,7 +5324,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "About Us"
+            "value": "Om oss"
           }
         },
         "pt-PT": {
@@ -5336,25 +5336,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chi siamo"
+            "value": "Despre noi"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "O nas"
+            "value": "O nás"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "About Us"
+            "value": "Om oss"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "О нас"
+            "value": "Про нас"
           }
         }
       }
@@ -5485,25 +5485,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sitio web oficial"
+            "value": "Web oficial"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Oficjalna strona internetowa"
+            "value": "Oficiální web"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Official Website"
+            "value": "Officiel hjemmeside"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Official Website"
+            "value": "Επίσημος ιστότοπος"
           }
         },
         "es-419": {
@@ -5515,7 +5515,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Official Website"
+            "value": "Virallinen verkkosivusto"
           }
         },
         "fr-CA": {
@@ -5527,67 +5527,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Official Website"
+            "value": "אתר רשמי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Official Website"
+            "value": "आधिकारिक वेबसाइट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Official Website"
+            "value": "Službena web-stranica"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Official Website"
+            "value": "Hivatalos webhely"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Situs Resmi"
+            "value": "Laman Web Rasmi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Official Website"
+            "value": "Offisiell nettside"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Site oficial"
+            "value": "Website oficial"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sito ufficiale"
+            "value": "Site oficial"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Oficjalna strona internetowa"
+            "value": "Oficiálna webová stránka"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Official Website"
+            "value": "Officiell webbplats"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Официальный сайт"
+            "value": "Офіційний сайт"
           }
         }
       }
@@ -5718,25 +5718,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Política de privacidad"
+            "value": "Política de privadesa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Polityka prywatności"
+            "value": "Zásady ochrany soukromí"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Privacy Policy"
+            "value": "Privatlivspolitik"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Privacy Policy"
+            "value": "Πολιτική απορρήτου"
           }
         },
         "es-419": {
@@ -5748,7 +5748,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Privacy Policy"
+            "value": "Tietosuojakäytäntö"
           }
         },
         "fr-CA": {
@@ -5760,67 +5760,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Privacy Policy"
+            "value": "מדיניות פרטיות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Privacy Policy"
+            "value": "गोपनीयता नीति"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Privacy Policy"
+            "value": "Pravila privatnosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Privacy Policy"
+            "value": "Adatvédelmi irányelvek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kebijakan Privasi"
+            "value": "Dasar Privasi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Privacy Policy"
+            "value": "Personvernerklæring"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Política de Privacidade"
+            "value": "Política de privacidade"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informativa sulla privacy"
+            "value": "Politica de confidențialitate"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Polityka prywatności"
+            "value": "Zásady ochrany súkromia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Privacy Policy"
+            "value": "Integritetspolicy"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Политика конфиденциальности"
+            "value": "Політика конфіденційності"
           }
         }
       }
@@ -5951,109 +5951,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Condiciones del servicio"
+            "value": "Condicions del servei"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Warunki świadczenia usług"
+            "value": "Podmínky služby"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terms of Service"
+            "value": "Servicevilkår"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terms of Service"
+            "value": "Όροι χρήσης"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Condiciones del servicio"
+            "value": "Términos del servicio"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terms of Service"
+            "value": "Käyttöehdot"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conditions d’utilisation"
+            "value": "Conditions d'utilisation"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terms of Service"
+            "value": "תנאי שירות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terms of Service"
+            "value": "सेवा की शर्तें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terms of Service"
+            "value": "Uvjeti usluge"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terms of Service"
+            "value": "Felhasználási feltételek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ketentuan Layanan"
+            "value": "Terma Perkhidmatan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terms of Service"
+            "value": "Vilkår for bruk"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Termos de Serviço"
+            "value": "Termos de serviço"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Termini di servizio"
+            "value": "Termeni și condiții"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Warunki świadczenia usług"
+            "value": "Podmienky služby"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terms of Service"
+            "value": "Användarvillkor"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Условия использования"
+            "value": "Умови надання послуг"
           }
         }
       }
@@ -6184,25 +6184,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comprueba si hay una versión más reciente disponible."
+            "value": "Comprova si hi ha una versió més recent disponible."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sprawdź, czy dostępna jest nowsza wersja."
+            "value": "Zkontrolujte, zda je k dispozici novější verze."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check whether a newer version is available."
+            "value": "Undersøg, om der findes en nyere version."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check whether a newer version is available."
+            "value": "Ελέγξτε αν υπάρχει νεότερη έκδοση."
           }
         },
         "es-419": {
@@ -6214,79 +6214,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check whether a newer version is available."
+            "value": "Tarkista, onko uudempi versio saatavilla."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vérifie si une version plus récente est disponible."
+            "value": "Vérifiez si une version plus récente est disponible."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check whether a newer version is available."
+            "value": "בדוק אם קיימת גרסה חדשה יותר."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check whether a newer version is available."
+            "value": "जाँचें कि क्या कोई नया संस्करण उपलब्ध है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check whether a newer version is available."
+            "value": "Provjeri je li dostupna novija verzija."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check whether a newer version is available."
+            "value": "Nézd meg, elérhető-e újabb verzió."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Periksa apakah versi yang lebih baru tersedia."
+            "value": "Semak sama ada versi lebih baharu tersedia."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check whether a newer version is available."
+            "value": "Sjekk om en nyere versjon er tilgjengelig."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Verifique se uma versão mais recente está disponível."
+            "value": "Verifique se está disponível uma versão mais recente."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Controlla se è disponibile una versione più recente."
+            "value": "Verifică dacă este disponibilă o versiune mai nouă."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sprawdź, czy dostępna jest nowsza wersja."
+            "value": "Skontrolujte, či je dostupná novšia verzia."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check whether a newer version is available."
+            "value": "Kontrollera om en nyare version är tillgänglig."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Проверьте, доступна ли более новая версия."
+            "value": "Перевірте, чи доступна новіша версія."
           }
         }
       }
@@ -6417,25 +6417,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manuales"
+            "value": "Manuals"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podręczniki"
+            "value": "Příručky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manuals"
+            "value": "Vejledninger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manuals"
+            "value": "Εγχειρίδια"
           }
         },
         "es-419": {
@@ -6447,7 +6447,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manuals"
+            "value": "Käyttöohjeet"
           }
         },
         "fr-CA": {
@@ -6459,37 +6459,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manuals"
+            "value": "מדריכים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manuals"
+            "value": "पुस्तिकाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manuals"
+            "value": "Priručnici"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manuals"
+            "value": "Kézikönyvek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "manual"
+            "value": "Manual"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manuals"
+            "value": "Manualer"
           }
         },
         "pt-PT": {
@@ -6501,25 +6501,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manuali"
+            "value": "Manuale"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podręczniki"
+            "value": "Príručky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manuals"
+            "value": "Manualer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Руководства"
+            "value": "Посібники"
           }
         }
       }
@@ -6650,109 +6650,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aún no hay documentación."
+            "value": "Encara no hi ha documentació disponible."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie jest jeszcze dostępna żadna dokumentacja."
+            "value": "Zatím není k dispozici žádná dokumentace."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No documentation is available yet."
+            "value": "Der er endnu ingen dokumentation tilgængelig."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No documentation is available yet."
+            "value": "Δεν υπάρχει ακόμη διαθέσιμη τεκμηρίωση."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aún no hay documentación."
+            "value": "Aún no hay documentación disponible."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No documentation is available yet."
+            "value": "Dokumentaatiota ei ole vielä saatavilla."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aucune documentation disponible pour l’instant."
+            "value": "Aucune documentation n'est encore disponible."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No documentation is available yet."
+            "value": "אין עדיין תיעוד זמין."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No documentation is available yet."
+            "value": "अभी तक कोई दस्तावेज़ उपलब्ध नहीं है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No documentation is available yet."
+            "value": "Još nema dostupne dokumentacije."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No documentation is available yet."
+            "value": "Még nem érhető el dokumentáció."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Belum ada dokumentasi yang tersedia."
+            "value": "Belum ada dokumentasi tersedia."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No documentation is available yet."
+            "value": "Ingen dokumentasjon er tilgjengelig ennå."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhuma documentação está disponível ainda."
+            "value": "Ainda não há documentação disponível."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Non è ancora disponibile alcuna documentazione."
+            "value": "Încă nu există documentație disponibilă."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie jest jeszcze dostępna żadna dokumentacja."
+            "value": "Zatiaľ nie je k dispozícii žiadna dokumentácia."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No documentation is available yet."
+            "value": "Det finns ingen dokumentation ännu."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Никакой документации пока нет."
+            "value": "Документація ще недоступна."
           }
         }
       }
