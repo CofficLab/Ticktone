@@ -618,7 +618,7 @@
 			repositoryURL = "https://github.com/lumi-softworks/LumiProviders.git";
 			requirement = {
 				kind = exactVersion;
-				version = 1.28.4;
+				version = 1.29.0;
 			};
 		};
 		B746FA1C33413E6E1CBF75EE /* XCRemoteSwiftPackageReference "LumiFactory" */ = {
@@ -626,7 +626,7 @@
 			repositoryURL = "https://github.com/lumi-softworks/LumiFactory.git";
 			requirement = {
 				kind = exactVersion;
-				version = 1.7.13;
+				version = 1.11.0;
 			};
 		};
 		C048A36AEE3422F5249370B8 /* XCRemoteSwiftPackageReference "LumiPluginRootView" */ = {
